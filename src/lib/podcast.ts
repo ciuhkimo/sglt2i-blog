@@ -53,6 +53,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'NTDfowvcUNA',
 		appleEpisodeId: '1000804568150',
 	},
+	'/blog/influenza-vaccination-advanced-ckd/': {
+		episode: 'EP05',
+		title: '【腎友】腎功能不好，打流感疫苗會傷腎嗎？',
+		firstoryStoryId: 'cmx1692i5076q01yzfcvoafjm',
+		youtubeId: 'cQ948WzQO34',
+		appleEpisodeId: '1000804617849',
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
