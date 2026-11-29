@@ -60,6 +60,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'cQ948WzQO34',
 		appleEpisodeId: '1000804617849',
 	},
+	'/blog/hd-post-hd-abdominal-pain-nomi/': {
+		episode: 'EP06',
+		title: '【臨床】透析後腹痛冒冷汗，別漏掉腸缺血',
+		firstoryStoryId: 'cmx1lk74f07v201yzbhaheg9t',
+		youtubeId: 'NAP2gcviVJ4',
+		appleEpisodeId: '1000804650199',
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
