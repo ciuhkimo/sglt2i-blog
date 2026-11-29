@@ -4,7 +4,7 @@ title: "CKM 新興治療（tirzepatide、atrasentan、atacicept、baxdrostat、f
 category: "整合藥物策略"
 version: "v1.8"
 status: ""
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 next_review: 2026-12-18
 tags:
   - CKM-syndrome
@@ -86,7 +86,7 @@ seo_title: "Q13 CKM 新興治療：atacicept、atrasentan、tirzepatide、baxdro
 | **Semaglutide** | FLOW + FDA CKD label | T2D+CKD 可降低 major kidney events / CV death 風險 | 已落地，不再只是 pipeline | 作為 GLP-1 renal comparator |
 | **Tirzepatide** | SUMMIT、SURPASS-4 post hoc、SURPASS-CVOT + official labels | CKM 訊號強，但腎臟與 HFpEF 仍沒有官方腎臟 / HFpEF label | 已核准 T2D；另有 obesity / OSA in obesity indications；非 kidney label | 常由 diabetes / obesity / HF pathway 先遇到 |
 | **Atrasentan (Vanrafia／穩腎優)** | ALIGN + FDA accelerated approval + 台灣許可證 | primary IgAN、快速進展風險高、以蛋白尿下降為目前核准基礎 | 美國已核准；**台灣 2026-06-22 核准**（衛部藥輸字第029157號）；hard renal outcome confirmatory data 待完成 | nephrology-facing add-on 藥物；台灣已可取得 |
-| **Atacicept (Trutakna)** | ORIGIN 3 第 36 週期中分析（NEJM, PMID 41196369）+ FDA 核准仿單 | primary IgAN、以蛋白尿下降為核准基礎的 BAFF／APRIL 雙抑制劑 | 美國 2026-07-07 accelerated approval（BLA 761486）；**截至 2026-11-15，TFDA 已發證許可證資料查無紀錄**；104 週 confirmatory 資料 2026-09-15 由廠商公告、尚未同儕審查 | 與 atrasentan 同層級的 IgAN add-on；屬免疫抑制劑，多一層感染與疫苗時程考量 |
+| **Atacicept (Trutakna)** | ORIGIN 3 第 36 週期中分析（NEJM, PMID 41196369）+ 104 週最終療效分析（NEJM 2026-10-22, PMID 42911181）+ FDA 核准仿單 | primary IgAN、以蛋白尿下降為核准基礎的 BAFF／APRIL 雙抑制劑 | 美國 2026-07-07 accelerated approval（BLA 761486）；**截至 2026-11-15，TFDA 已發證許可證資料查無紀錄**；104 週最終分析已於 NEJM 發表；**Vera 已於 2026-11-03 提交 sBLA 申請完整核准**（送件不是核准，FDA 目前仍為降低蛋白尿的加速核准） | 與 atrasentan 同層級的 IgAN add-on；屬免疫抑制劑，多一層感染與疫苗時程考量 |
 | **Baxdrostat (Baxfendy)** | BrigHTN / BaxHTN + 美國核准仿單 | aldosterone synthase inhibitor，對 uncontrolled / resistant HTN 有明顯降壓效果 | 美國 2026-05-15 核准、歐盟 CHMP 2026-11 建議核准，適應症皆為**高血壓**；截至 2026-11-15，TFDA 已發證許可證資料查無紀錄 | 不是腎臟科適應症；仿單載明 eGFR <45 起始未建立、最常見不良反應為高血鉀 |
 | **Orforglipron (Foundayo)** | ATTAIN-1（NEJM, PMID 40960239）+ 美國核准仿單 | 口服小分子 GLP-1 RA，已取得減重適應症；**沒有 T2D 適應症、沒有腎臟適應症** | 美國 2026-04-01 核准（NDA 220934），適應症為**成人肥胖／過重合併共病的減重與長期維持**；截至 2026-11-15，TFDA 已發證許可證資料查無紀錄 | 可能改變 GLP-1 RA 的給藥途徑門檻；無 dedicated renal outcome data |
 | **Retatrutide** | 三個 phase 2 試驗（PMID 37366315／37385280／38858523）| GIP／GLP-1／glucagon triple agonist，減重與肝脂訊號強，**腎臟 hard endpoint 尚未產生** | **尚未核准**（美、台皆查無已核准紀錄）；phase 3 進行中，含帶腎臟複合終點的 TRIUMPH-Outcomes | 現階段不是臨床選項；追蹤 TRIUMPH-Outcomes |
@@ -341,22 +341,24 @@ seo_title: "Q13 CKM 新興治療：atacicept、atrasentan、tirzepatide、baxdro
 - 基線特徵對台灣讀者特別相關：**55% 為亞洲人**、43% 白人，平均年齡 40 歲，geometric mean UPCR 1.5 g/g，平均 eGFR 65 mL/min/1.73 m²，**53% 已在使用 SGLT2i**。試驗期間無人接受 rescue 免疫抑制治療。
 - 不良事件發生率 **59.3% vs 50.0%**，多數為輕度或中度。
 
-### 3. 2026-09-15 的兩年資料：目前只能寫到哪裡
+### 3. ORIGIN 3 最終療效分析（104 週）：目前只能寫到哪裡
 
-廠商於 **2026-09-15** 公告 ORIGIN 3 **104 週最終療效分析**（428 人），**尚未經同儕審查發表**：
+ORIGIN 3 **104 週最終療效分析**已於 **N Engl J Med 2026-10-22** 發表（PMID 42911181；atacicept 214 人、placebo 214 人）：
 
-- 年化 eGFR slope：atacicept **−0.6**（95% CI −1.6 至 0.4）vs placebo **−5.6**（−6.6 至 −4.6）mL/min/1.73 m²／年，組間差 **+5.0（3.6–6.5）**。
-- 腎病進展複合終點事件數 **11 對 38**，**HR 0.24（0.12–0.48）**。
-- 另報告透析 ≥30 天／移植／死亡：**0 對 8**。
+- 截至 104 週的年化 eGFR slope：atacicept **−0.60** vs placebo **−5.60** mL/min/1.73 m²／年，組間差 **+5.00（95% CI 3.55–6.45）**。
+- 腎病進展複合終點：**11/214 對 38/214**，**HR 0.24（95% CI 0.12–0.48）**。
+- 另列的「**透析 ≥30 天、移植或死亡**」為 **0 對 7**。這是三者合併計算，**不是單看透析**。
+- 更正說明：本文先前依 2026-09-15 廠商公告寫「0 對 8」。Vera 的 10-Q 說明，舊數字多算了一位**因 AKI 短暫透析**的安慰劑組受試者，現依最終分析改為 0 對 7。
 
 **可以直接寫：**
 
-- 這是一支**已在美國核准**的藥；104 週結果屬於用來驗證臨床效益的 **confirmatory evidence**，廠商表示規劃 2026 Q4 以此支持 sBLA。**是否轉為 traditional approval 由 FDA 審查決定，不是既定路徑。**
-- eGFR slope 的方向與幅度，與 phase 2b 開放性延伸期 96 週所觀察到的 **−0.6 mL/min/1.73 m²／年**（JASN 2025, PMID 39462308）一致。兩者出現方向一致的 point estimate，是目前較實在的支持訊號；但設計與證據層級不同，且 104 週結果尚未同儕審查，**不等同 independent replication**。
+- 這是一支**已在美國核准**的藥；104 週結果是用來驗證臨床效益的 **confirmatory evidence**，現已有同儕審查發表。
+- **Vera 已於 2026-11-03 提交 sBLA，申請完整核准。送件不是核准**；截至本文更新，FDA 對 Trutakna 的核准仍是**以降低蛋白尿為依據的加速核准**。是否轉為完整核准由 FDA 審查決定，不是既定路徑。
+- eGFR slope 的方向與幅度，與 phase 2b 開放性延伸期 96 週所觀察到的 **−0.6 mL/min/1.73 m²／年**（JASN 2025, PMID 39462308）一致。兩者方向一致的 point estimate 是目前較實在的支持訊號；但兩者的設計與證據層級不同，**不等同 independent replication**。
 
 **不應過度寫成：**
 
-- 已證實延緩腎功能下降 —— **仿單自己還寫著尚未確立**；兩年資料未經同儕審查，複合終點的成分定義未完整交代，本文不據以計算 ARR／NNT。
+- 已證實延緩腎功能下降 —— **仿單自己還寫著尚未確立**；在 FDA 對 sBLA 作出決定、仿單更新之前，寫成已證實會超前實際法規狀態。本文也不據以計算 ARR／NNT。
 - 已完成 full approval。
 - 可外推至透析或移植族群 —— 試驗 eGFR 下限是 ≥30，這些族群沒有資料。
 
@@ -563,7 +565,7 @@ ZEUS（Ridker et al., *N Engl J Med* 2026, PMID 43001751, DOI 10.1056/NEJMoa2612
 ```text
 若是 atacicept
 → 美國已核准（2026-07-07），適應症與 atrasentan 同樣是 primary IgAN 的蛋白尿下降
-→ 核准基礎同為 surrogate；兩年 confirmatory 資料已公告但尚未同儕審查
+→ 核准基礎同為 surrogate；兩年 confirmatory 資料已於 NEJM 發表（2026-10-22）；sBLA 已於 2026-11-03 送件、尚未核准
 → 截至 2026-11-15，TFDA 已發證許可證資料查無紀錄；就一般已核准藥品而言尚非可常規開立
 → 該資料不能判定是否已送件或審查中；專案進口與院內取得狀態未查
 ```
@@ -625,7 +627,7 @@ ZEUS（Ridker et al., *N Engl J Med* 2026, PMID 43001751, DOI 10.1056/NEJMoa2612
    - CKM 確實在擴張，但不同藥物目前站的位置差很多
 
 8. **把 atacicept 的兩年資料寫成「已證實延緩腎功能下降」**
-   - 該資料 2026-09-15 由廠商公告、尚未同儕審查，複合終點成分定義未完整交代
+   - 104 週最終分析雖已於 NEJM 2026-10-22 發表，Vera 也已於 2026-11-03 提交 sBLA，但**送件不是核准**
    - 更關鍵的是：**它自己的核准仿單目前仍寫著「尚未確立是否延緩長期腎功能下降」**——在 label 更新前，寫成已證實會超前實際法規狀態
 
 9. **把「仿單沒有腎功能不全劑量小節」讀成「缺乏腎功能不全資料」**
@@ -644,7 +646,7 @@ ZEUS（Ridker et al., *N Engl J Med* 2026, PMID 43001751, DOI 10.1056/NEJMoa2612
 - **Tirzepatide dedicated kidney-outcome pathway** 目前仍不足
 - **台灣對 baxdrostat 的送件或審查進度**（許可證資料集查無，但送件狀態不在該資料集範圍）
 - **Vanrafia 在台灣的健保給付條件**（許可證已確認，給付未查）
-- **Atacicept 的 confirmatory 路徑細節**：核准函列的 postmarketing requirement（PMR 4970-1）時程為 **Trial Completion 03/2027、Final Report Submission 07/2027**，但廠商公告規劃 **2026 Q4 遞交 sBLA**。兩者屬不同 regulatory milestone，本文僅並列記錄，不推論其關係或後續 FDA action
+- **Atacicept 的 confirmatory 路徑細節**：核准函列的 postmarketing requirement（PMR 4970-1）時程為 **Trial Completion 03/2027、Final Report Submission 07/2027**，而 **Vera 已於 2026-11-03 提交 sBLA 申請完整核准**。兩者屬不同 regulatory milestone，本文僅並列記錄，不推論其關係或後續 FDA action
 - **Atacicept 在台灣的送件或審查進度**（許可證資料集查無已發證許可證，送件狀態不在該資料集範圍）
 
 ### 中度不確定
@@ -658,7 +660,7 @@ ZEUS（Ridker et al., *N Engl J Med* 2026, PMID 43001751, DOI 10.1056/NEJMoa2612
 - ALIGN 後續腎功能資料與 confirmatory outcome updates
 - Baxdrostat 核准後的 CKD program 與長期腎功能資料（仿單目前只有 12 週的 eGFR 變化）
 - FIND-CKD 發表後的 label / guideline 更新進程（full publication 已於 NEJM 2026 完成, PMID 42246672）
-- **ORIGIN 3 的 104 週結果是否完成同儕審查發表**，以及複合終點的成分定義與完整安全性資料
+- **FDA 對 atacicept sBLA（2026-11-03 提交）的審查結果**：送件不是核准，在 FDA 作出決定前仍以加速核准看待
 - **atacicept 仿單的 accelerated approval 限制句是否隨 sBLA 移除**——後續應以 FDA supplemental／full-approval action、Drugs@FDA 紀錄與當時現行仿單綜合判定；限制句是否移除是其中一個重要監測點，不是唯一指標
 - 各藥物在 KDIGO / ADA / HF guideline 的整合方式與排序
 
@@ -671,7 +673,7 @@ ZEUS（Ridker et al., *N Engl J Med* 2026, PMID 43001751, DOI 10.1056/NEJMoa2612
 3. **FIND-CKD 完整論文發表後的 subgroup / potassium / eGFR slope 細節**
 4. **Tirzepatide 後續是否出現新的正式 cardiorenal label expansion**
 5. **台灣 atacicept 是否已進入任何正式申請程序**（許可證資料集查無已發證許可證；送件狀態不在該資料集範圍）
-6. **ORIGIN 3 104 週複合終點的成分定義**（廠商公告未完整交代，因此本文不計算 ARR／NNT）
+6. **FDA 對 atacicept sBLA（Vera 2026-11-03 提交、申請完整核准）的決定**，以及仿單限制句是否隨之更新；在此之前，不寫成已完整核准
 
 ---
 
@@ -727,8 +729,11 @@ ZEUS（Ridker et al., *N Engl J Med* 2026, PMID 43001751, DOI 10.1056/NEJMoa2612
    https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220934%22
 41. U.S. FDA. **FOUNDAYO prescribing information**（本文適應症逐字、limitation of use「不建議與另一種 GLP-1 receptor agonist 併用」、起始 0.8 mg 與最高 17.2 mg/日之調升方式，以及 §14 載明療效資料來自 investigational formulation、以 FOUNDAYO 的 equivalent dosages 呈現，均引自本檔；仿單版本日 2026-07-29，經 openFDA drug/label 取用，取用日 2026-10-09）.
    https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22orforglipron%22
-32. Vera Therapeutics. **ORIGIN 3 兩年最終療效分析公告**（2026-09-15；本文 104 週 eGFR slope、複合終點與 sBLA 規劃均引自本公告，該資料尚未同儕審查）.
+32. （歷史）Vera Therapeutics. **ORIGIN 3 兩年最終療效分析公告**（2026-09-15；本文 104 週數字已改引 NEJM 最終分析〔#54〕，本公告的「透析／移植／死亡 0 對 8」已依 10-Q 更正為 0 對 7〔#55〕）.
    https://ir.veratx.com/news-releases/news-release-details/vera-therapeutics-announces-trutaknatm-atacicept-vymj-stabilized
+54. Barratt J, Brenner RM, Barbour SJ, et al. **Atacicept in IgA Nephropathy — Phase 3 Trial Final Efficacy Analysis.** N Engl J Med. Published 2026-10-22. PMID: **42911181**. DOI: **10.1056/NEJMoa2610103**（104 週年化 eGFR slope −0.60 vs −5.60，組間差 5.00，95% CI 3.55–6.45；複合終點 11/214 vs 38/214，HR 0.24，95% CI 0.12–0.48；透析、移植或死亡 0 vs 7）.
+   https://doi.org/10.1056/NEJMoa2610103
+55. Vera Therapeutics. **2026 年第三季 10-Q 與業務更新**（2026-11；sBLA 於 2026-11-03 提交、申請完整核准；說明先前「0 對 8」多計一位因 AKI 短暫透析的安慰劑組受試者）.
 53. European Medicines Agency. **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 November 2026**（建議授予 Baxfendy（baxdrostat）上市許可，適應症為控制不佳的高血壓）.
    https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026
 
