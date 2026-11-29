@@ -3,7 +3,7 @@ title: "KDIGO 2026 貧血指南：透析單位可立刻採用的 8 件事 + 台�
 description: "KDIGO 2026 Anemia in CKD Guideline 完整解讀：ESA / 鐵管理 / HIF-PHi（roxadustat、daprodustat、vadadustat）三 agent 安全 profile / PIVOTAL 評估 / 台灣 NHI 給付 / 2021 年報達標率 / 真實 HD 中心 IFS protocol，並對照 ERBP commentary。"
 category: "腎臟科血液透析併發症"
 target_audience: "腎臟科醫師、透析中心護理師、內科醫師"
-last_updated: 2026-10-30
+last_updated: 2026-11-29
 tags: [貧血, anemia, KDIGO, KDIGO-2026, ESA, HIF-PHi, roxadustat, daprodustat, vadadustat, PIVOTAL, IV-iron, ferritin, TSAT, 血液透析, HD, ERBP, 健保, 台灣, 透析貧血]
 seo_title: "KDIGO 2026 貧血指南解讀：透析單位 8 件事 + 台灣 NHI 實務"
 ---
@@ -17,7 +17,7 @@ seo_title: "KDIGO 2026 貧血指南解讀：透析單位 8 件事 + 台灣 NHI �
 
 - **KDIGO 2025 草案已正式發表為 KDIGO 2026**（exec summary 2026-01；ERBP commentary NDT 2026）。
 - **ESA 立場保守如舊**：HD/PD Hb **9.0–10.0 g/dL 啟動**，maintenance **<11.5 g/dL**（ERBP 修正建議 10–12，避免 routine <10）。
-- **鐵管理是真正的大幅更新**：iron initiation 改為 **ferritin <100 + TSAT <40%, OR 100–299 + TSAT <25%**；HD 採 **proactive IV iron** + high-dose, low-frequency；ferritin **≥700 OR TSAT ≥40%** 必須 withhold。
+- **鐵管理是真正的大幅更新**：**HD** 啟動補鐵為 **ferritin ≤500 ng/mL 且 TSAT ≤30%**（Rec 2.1，2D），並採 **proactive IV iron** + high-dose, low-frequency；**未透析 CKD 與 PD** 改為 **ferritin <100 + TSAT <40%，或 100–299 + TSAT <25%**（Rec 2.3）；ferritin **>700 或 TSAT ≥40%** 時可合理暫停 routine iron（PP 2.2）。
 - **HIF-PHi 是 conditional alternative**：ESA 仍 first-line；roxadustat 啟動後 4 週要追 TSH + free T3/T4。
 - **大多數推薦的 GRADE certainty 是 1D**（strong recommendation, very low certainty evidence）——指引本身坦承證據強度不高。
 - **台灣 NHI 限制**：ESA 月上限 20,000 IU / 100 mcg；Vadadustat 健保 2025 不予獨立核價（自費）；CTA 級別品質指標只要求 Hb >8.5（vs KDIGO 黃金 10–11.5 落差大）。
@@ -47,11 +47,12 @@ KDIGO 2026 Anemia in CKD Guideline 在 2026 年 1 月正式發表 executive summ
 | **ESA 啟動 Hb（HD/PD）** | 9.0–10.0 g/dL | 同 |
 | **ESA 啟動 Hb（NDD）** | Individualize（症狀、輸血風險、QoL）| 同 |
 | **Maintenance Hb 上限** | **<11.5 g/dL** | **10–12 g/dL，避免 routine <10** |
-| **Iron initiation 條件** | Ferritin **<100 ng/mL + TSAT <40%**, OR **100–299 + TSAT <25%** | 同；但對 100–299 + TSAT <25% 證據強度有疑慮 |
-| **Iron upper limit** | Ferritin **≥700 ng/mL** OR TSAT **≥40%** → withhold | 警告 high-CRP 病人 liberal iron 風險 |
+| **Iron initiation（HD）** | Ferritin **≤500 ng/mL 且 TSAT ≤30%**（Rec 2.1）| — |
+| **Iron initiation（未透析 CKD／PD）** | Ferritin **<100 ng/mL + TSAT <40%**, OR **100–299 + TSAT <25%**（Rec 2.3）| 同；但對 100–299 + TSAT <25% 證據強度有疑慮 |
+| **Iron upper limit** | Ferritin **>700 ng/mL** OR TSAT **≥40%** → 可合理暫停 routine iron（PP 2.2）| 警告 high-CRP 病人 liberal iron 風險 |
 | **HD route** | **IV iron proactive**（PIVOTAL）+ high-dose, low-frequency | 同 |
 | **NDD route** | Oral 優先；無效 1–3 個月改 IV | 同 |
-| **Hb monitoring（dose adjustment）** | **每 2–4 週** | **避免 4 週內上升 >2 g/dL** |
+| **Hb monitoring（dose adjustment）** | **每 2–4 週**，避免該期間 Hb 上升 **>1.0 g/dL**（PP 3.4.3.2）| — |
 | **Hb monitoring（穩定期）** | 每 3 個月 | 同 |
 | **Iron monitoring** | NDD/PD 每 3 個月；HD 每 1–3 個月 | 同 |
 | **HIF-PHi 立場** | **Conditional alternative**；ESA 仍 first-line | 同 |
@@ -67,8 +68,8 @@ KDIGO 2026 Anemia in CKD Guideline 在 2026 年 1 月正式發表 executive summ
 |---|---|---|---|
 | **Iron deficiency 名詞** | absolute / functional iron deficiency | **systemic iron deficiency / iron-restricted erythropoiesis** | 更貼近 hepcidin-mediated iron sequestration 的生理機轉 |
 | **初始 anemia panel** | 含 B12 / folate routine | **聚焦 CBC、reticulocyte、ferritin、TSAT**；B12/folate 移到擴充 panel | 提升效率；B12/folate 缺乏並非 CKD anemia 主要病因 |
-| **Iron initiation 閾值** | TSAT ≤30% + ferritin ≤500 | **更主動**（<100 / 100–299 + TSAT <25–40%）| 把缺鐵拉前處理，符合 iron-first strategy |
-| **Iron upper limit** | 不刻意超過 TSAT 30% / ferritin 500 | **明確 ferritin ≥700 或 TSAT ≥40% 暫停** | PIVOTAL stop rule 制度化 |
+| **Iron initiation 閾值** | TSAT ≤30% + ferritin ≤500 | **HD 不變**（ferritin ≤500 且 TSAT ≤30%）；**未透析 CKD／PD 另訂**（<100 + TSAT <40%，或 100–299 + TSAT <25%）| HD 與 2012 相同；未透析 CKD／PD 依 RCT 最寬納入條件設定 |
+| **Iron upper limit** | 不刻意超過 TSAT 30% / ferritin 500 | **明確 ferritin >700 或 TSAT ≥40% 可合理暫停** | PIVOTAL stop rule 制度化 |
 | **HD iron strategy** | Reactive trial-of-iron | **Proactive IV iron**（PIVOTAL）| 從 ESA 為主翻轉為鐵優先 |
 | **Hb monitoring 頻率** | 多每 3 個月 | **dose adjustment 期 2–4 週** | 從「定期追蹤」轉向「避免 overshoot」|
 
@@ -99,7 +100,7 @@ KDIGO 2026 把 HD 的 anemia management 從「ESA 為主、鐵為輔」翻轉成
 
 ### 我會這樣讀 PIVOTAL
 
-> **Incident HD（剛開始透析）+ ferritin <500 + TSAT <30% → KDIGO 2026 proactive IV iron 是合理 default。**
+> **Incident HD（剛開始透析）+ ferritin ≤500 + TSAT ≤30% → KDIGO 2026 proactive IV iron 是合理 default。**
 >
 > **長透析齡（>5 年）+ ferritin 已 >500 + 高 hsCRP → 不要無腦套 PIVOTAL；該病人個別化評估，並且要追蹤 hepatic iron MRI（如果可以）或至少 CRP/TSAT trend。**
 
@@ -322,16 +323,16 @@ ASCEND-D analysis（Hedayati 2024）：MACE 風險的增加可由 **age + prior 
 | 決策點 | KDIGO 2026 | 此中心 protocol | 差異 |
 |---|---|---|---|
 | 啟動 Hb 門檻 | 未明確（個別化）| **Hb < 10** | 較保守——「等貧血明顯才補」 |
-| 啟動 TSAT 門檻 | <40%（或 <25% if ferritin 100–299）| **TSAT < 30%** | **較嚴格 10%**——TSAT ≥30% 就停 |
-| 啟動 ferritin 門檻 | **<100**, OR 100–299 + TSAT <25% | **Ferritin ≤ 800** | **較寬**——接近 KDIGO 2012 上限 |
-| 停鐵 ferritin 上限 | ≥ 700 | **> 800** | 差距 100，方向一致 |
+| 啟動 TSAT 門檻 | **≤30%**（HD，Rec 2.1）| **TSAT < 30%** | 幾乎一致（TSAT 剛好 30% 時院內不打） |
+| 啟動 ferritin 門檻 | **≤500**（HD，Rec 2.1）| **Ferritin ≤ 800** | **較寬**——ferritin 500–800 院內仍給 4 週療程 |
+| 停鐵 ferritin 上限 | **> 700**（PP 2.2，「可合理暫停」）| **> 800**（院內做法）| 差距 100，方向一致 |
 | Dosing strategy | Proactive, high-dose, low-frequency | **Fe-back 100 mg QW × 4 或 8 週** | 數學上 ≈ PIVOTAL 400 mg/月 |
 | Re-assessment | 每 1–3 個月 | **每 3 個月** | ✅ 一致 |
 
-### 設計哲學：「啟動嚴、上限寬」
+### 設計哲學：「TSAT 從嚴、ferritin 上限寬」
 
-- **TSAT < 30% 才打**（KDIGO 用 <40%）→ 啟動較嚴
-- **Ferritin ≤ 800 才停**（KDIGO 用 ≥700）→ 上限較寬
+- **TSAT < 30% 才打**（KDIGO HD 用 ≤30%）→ 與 KDIGO 幾乎一致
+- **Ferritin > 800 才停**（KDIGO 用 >700）→ 上限較寬（院內做法）
 
 合起來等於：**「真的有缺鐵的人才補，但補就補到位」**——這是一個 evidence-aware 但反映台灣 HD 已累積足夠 IV iron 的調整。
 
@@ -373,8 +374,8 @@ KDIGO 2026 沒講療程長度。此中心**用 ferritin baseline 決定療程**�
 
 | 學習點 | 內容 |
 |---|---|
-| 1 | **不要直接 import KDIGO 2026 的 ferritin <100 / <300 cutoffs**——可能不適合長透析齡 cohort |
-| 2 | **「啟動嚴 + 上限寬」是合理 framework**——避免 over-iron + 確保真缺鐵不漏 |
+| 1 | **HD 不要套用 KDIGO 2026 的 ferritin <100 / 100–299 分段**——那是未透析 CKD 與 PD 的門檻（Rec 2.3）；HD 是 ferritin ≤500 且 TSAT ≤30%（Rec 2.1） |
+| 2 | **「TSAT 從嚴 + ferritin 上限寬」是可討論的院內 framework**——但 ferritin >700 仍續補屬院內做法，非 KDIGO 建議 |
 | 3 | **療程 stratification（4 週 vs 8 週）給 KDIGO 沒給的個別化** |
 | 4 | **每個中心應該每年 review 自己的 70/30 比例** vs 國際/全國平均，找出 calibration gap |
 | 5 | **De-implement 沒證據的 adjunctive therapy** 跟 implement 新 protocol 同樣重要 |
@@ -388,11 +389,11 @@ KDIGO 2026 沒講療程長度。此中心**用 ferritin baseline 決定療程**�
 | 臨床節點 | HD 單位建議 default rule |
 |---|---|
 | **每月監測** | Hb、ferritin、TSAT 一起看；ESA/HIF-PHi 啟動或調整期 Hb 拉到 2–4 週 |
-| **何時補鐵** | Ferritin <100 + TSAT <40%, OR 100–299 + TSAT <25% |
+| **何時補鐵** | Ferritin **≤500 且 TSAT ≤30%**（KDIGO Rec 2.1；<100／100–299 分段是未透析 CKD 與 PD 用）|
 | **HD 補鐵方式** | PIVOTAL-like proactive IV iron（每月 400 mg iron sucrose 或等效）|
-| **何時停鐵** | Ferritin ≥700 OR TSAT ≥40%；active infection 一律暫停 |
+| **何時停鐵** | Ferritin **>700** 或 TSAT **≥40%** 時可合理暫停 routine iron（PP 2.2；院內若沿用 >800，請標明為院內做法）；active infection 一律暫停 |
 | **何時啟動 ESA** | 鐵 repletion + 修正可逆原因後，maintenance HD Hb 9–10 g/dL |
-| **Hb 上升過快** | 4 週內 >2 g/dL → 先減量，不要等超標才停 |
+| **ESA 啟動或調整後** | 每 2–4 週追蹤 Hb 並調整劑量，避免該期間 Hb 上升 **>1.0 g/dL**（PP 3.4.3.2）；需要調降時優先減量而非停用 ESA，以免 Hb 急降（前提是 Hb 未超過 11.5 g/dL）|
 | **ESA hyporesponsiveness** | 立即 full anemia screen，**不要無限上調 ESA** |
 | **HIF-PHi 位置** | Conditional alternative；不取代 ESA first-line；**ESA 與 HIF-PHi 不可併用**；roxadustat 4 週追 TSH+T3/T4 |
 
@@ -492,7 +493,7 @@ PIVOTAL 對應的是 incident HD（<1 年）+ ferritin <400 + TSAT <30% 的 UK �
 > KDIGO 2026 把 HD anemia management 從「ESA 為主、鐵為輔」翻轉成「鐵優先、ESA 配合、HIF-PHi 條件性替代」。這個重構的 evidence base 是 **rigorous、transparent、但不是 RCT-grade certainty**——大多數推薦是 1D。
 >
 > 臨床上要學會兩件事：
-> 1. **Adopt 核心 thresholds**（Hb 9–10 啟動、<11.5 上限、ferritin/TSAT cutoffs、4 週監測）作為 default
+> 1. **Adopt 核心 thresholds**（Hb 9–10 啟動、<11.5 上限、ferritin/TSAT cutoffs、ESA 調整期每 2–4 週追 Hb）作為 default
 > 2. **同時對病人坦承 evidence quality 的限制**——upper safety thresholds 是 protocol convention 而非 validated biology；agent-specific HIF-PHi 安全 signal 是真的有差別
 
 > **這正是腎臟科臨床決策的真實面貌**——不是「對 vs 錯」，是在 partial evidence 下做出 defensible 選擇，並對病人坦承我們知道什麼、不知道什麼。
@@ -576,3 +577,7 @@ PIVOTAL 對應的是 incident HD（<1 年）+ ferritin <400 + TSAT <30% 的 UK �
 - [SGLT2i Q19 — 多藥組合策略](/sglt2i/q19-drug-combination-strategy/)
 - [Finerenone Q08 — 監測頻率](/finerenone/q08-monitoring-frequency/)
 - [CKM Q11 — 四柱整合策略](/ckm/q11-four-pillar-integration/)
+
+## 更正紀錄
+
+- **2026-11-29**：前版把未透析 CKD 與 PD 的補鐵啟動門檻（ferritin <100 + TSAT <40%，或 100–299 + TSAT <25%；Rec 2.3）誤寫為 HD 門檻；KDIGO 2026 對 HD 的建議是 ferritin ≤500 ng/mL 且 TSAT ≤30%（Rec 2.1）。暫停門檻原寫「ferritin ≥700」，更正為「>700 或 TSAT ≥40% 時可合理暫停」（PP 2.2）；HD SOP 中「4 週內 Hb 上升 >2 g/dL」更正為 KDIGO 的「ESA 啟動或調整後每 2–4 週追蹤，避免該期間上升 >1.0 g/dL」（PP 3.4.3.2）。摘要、門檻比較表、院內 protocol 對照與 HD SOP 已一併修正。
