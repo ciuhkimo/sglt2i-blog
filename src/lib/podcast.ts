@@ -74,6 +74,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'VJ04tic7cdk',
 		appleEpisodeId: '1000804765775', // 2026-11-30 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
 	},
+	'/blog/kdigo-2025-igan-igav-taiwan/': {
+		episode: 'EP08',
+		title: '【臨床】IgA 腎病變：蛋白尿未達標，下一步怎麼治？',
+		firstoryStoryId: 'cmx2x8mpt01w301z92ji0ccf0',
+		youtubeId: 'SyLujKf9M38',
+		appleEpisodeId: '1000804812538', // 2026-11-30 取自 Apple Podcasts 節目頁
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
