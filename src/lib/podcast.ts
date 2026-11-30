@@ -81,6 +81,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'SyLujKf9M38',
 		appleEpisodeId: '1000804812538', // 2026-11-30 取自 Apple Podcasts 節目頁
 	},
+	'/patient/skin-itch-hair-loss/': {
+		episode: 'EP09',
+		title: '【腎友】洗腎後皮膚一直癢，怎麼辦？',
+		firstoryStoryId: 'cmx3731190box01yzc3fs4b4b',
+		youtubeId: '_i2inwWaS2w',
+		// appleEpisodeId：Apple Podcasts 尚未同步，上架後補
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
