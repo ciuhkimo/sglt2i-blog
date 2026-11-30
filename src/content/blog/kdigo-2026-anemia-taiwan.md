@@ -572,6 +572,7 @@ PIVOTAL 對應的是 incident HD（<1 年）+ ferritin <400 + TSAT <30% 的 UK �
 
 ## 延伸閱讀
 
+- [KDIGO 指引總覽：各指引最新版本與狀態](/kdigo/)
 - [HD 透析後腹痛冒冷汗：別漏掉 NOMI](/blog/hd-post-hd-abdominal-pain-nomi/)
 - [DKD 四柱療法完整指南](/blog/dkd-four-pillars-2026/)
 - [SGLT2i Q19 — 多藥組合策略](/sglt2i/q19-drug-combination-strategy/)
