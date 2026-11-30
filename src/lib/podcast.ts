@@ -67,6 +67,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'NAP2gcviVJ4',
 		appleEpisodeId: '1000804650199',
 	},
+	'/patient/medication-otc-supplement-safety/': {
+		episode: 'EP07',
+		title: '【腎友】腎功能不好，還能吃止痛藥嗎？',
+		firstoryStoryId: 'cmx2o7caz08xo01x36pwnf1so',
+		youtubeId: 'VJ04tic7cdk',
+		appleEpisodeId: '1000804765775', // 2026-11-30 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
