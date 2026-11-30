@@ -266,6 +266,7 @@ const STATIC_NO_LASTMOD = new Set([
 	'/disclaimer/',
 	'/editorial-policy/',
 	'/finerenone/monitoring-card/',
+	'/kdigo/', // 導覽頁（2026-11-30）；狀態查核日寫在頁內，未接 frontmatter lastmod
 	'/listen/',
 	'/privacy/',
 	'/subscribe/',

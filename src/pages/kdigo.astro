@@ -1,0 +1,211 @@
+---
+// KDIGO 指引總覽：只做「狀態＋站內導覽」，不寫新的醫療結論。
+// 狀態欄於 2026-11-30 逐頁對 kdigo.org/guidelines/ 查核；更新狀態時請同步改 CHECKED。
+// 相關文章清單在 build 時依內文是否引用該指引自動產生（regulatory 週報除外）。
+import { getCollection } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+
+const CHECKED = '2026-11-30';
+
+const ROUTES: Record<string, string> = {
+	sglt2i: 'sglt2i', patient: 'patient', dialysis: 'dialysis', blog: 'blog', glp1ra: 'glp1ra',
+	sexualHealth: 'sexual-health', finerenone: 'finerenone', ckm: 'ckm', pa: 'pa', ruralNephrology: 'rural-nephrology',
+};
+
+type Page = { href: string; title: string; body: string };
+const pages: Page[] = [];
+for (const [col, base] of Object.entries(ROUTES)) {
+	const entries = await getCollection(col as any);
+	for (const e of entries as any[]) {
+		pages.push({ href: `/${base}/${e.id}/`, title: e.data.title, body: e.body ?? '' });
+	}
+}
+
+type Guideline = {
+	id: string;
+	name: string;
+	current: string;
+	status: string;
+	draft?: boolean;
+	kdigoUrl: string;
+	deepRead?: { href: string; label: string }[];
+	match: RegExp;
+};
+
+const GUIDELINES: Guideline[] = [
+	{
+		id: 'ckd',
+		name: 'CKD 評估與處置（CKD Evaluation and Management）',
+		current: '2024 正式版（Kidney International，2024-03）',
+		status: '2027 用藥管理焦點更新（Medications Management Focused Update）：公開審閱已結束，依回饋修訂中，尚未定稿。',
+		draft: true,
+		kdigoUrl: 'https://kdigo.org/guidelines/ckd-evaluation-and-management/',
+		deepRead: [{ href: '/blog/kdigo-2027-ckd-medications-draft/', label: 'KDIGO 2027 CKD 用藥草案重點' }],
+		match: /KDIGO\s*(2024|2027|2022\/2024)/,
+	},
+	{
+		id: 'diabetes',
+		name: '糖尿病與 CKD（Diabetes and CKD）',
+		current: '2022 正式版',
+		status: '2026 更新：公開審閱草案，依回饋修訂中，尚未定稿；目前仍以 2022 版為準。',
+		draft: true,
+		kdigoUrl: 'https://kdigo.org/guidelines/diabetes-ckd/',
+		match: /KDIGO\s*20(20|22|26)[^。\n]{0,40}(Diabetes|糖尿病)/,
+	},
+	{
+		id: 'anemia',
+		name: 'CKD 貧血（Anemia in CKD）',
+		current: '2026 正式版（取代 2012 版）',
+		status: '已發表於 Kidney International。',
+		kdigoUrl: 'https://kdigo.org/guidelines/anemia-in-ckd/',
+		deepRead: [{ href: '/blog/kdigo-2026-anemia-taiwan/', label: 'KDIGO 2026 貧血指南：透析單位可立刻採用的 8 件事' }],
+		match: /KDIGO[^。\n]{0,10}20(12|26)[^。\n]{0,15}(貧血|[Aa]nemia)/,
+	},
+	{
+		id: 'aki',
+		name: '急性腎損傷（AKI／AKD）',
+		current: '2012 正式版',
+		status: '更新版（AKI／AKD）：公開審閱草案，準備發表中，尚未定稿；官網同時標示 2026 與 2027 兩個年份。',
+		draft: true,
+		kdigoUrl: 'https://kdigo.org/guidelines/acute-kidney-injury/',
+		match: /KDIGO[^。\n]{0,25}(AKI|急性腎)/,
+	},
+	{
+		id: 'bp',
+		name: 'CKD 血壓（Blood Pressure in CKD）',
+		current: '2021 正式版',
+		status: '官網未列出進行中的更新。',
+		kdigoUrl: 'https://kdigo.org/guidelines/blood-pressure-in-ckd/',
+		match: /KDIGO\s*2021/,
+	},
+	{
+		id: 'igan',
+		name: 'IgA 腎病變／IgA 血管炎（IgAN／IgAV）',
+		current: '2025 正式版（Kidney International，2025-09）',
+		status: '官網未列正式更新；2026 另有 KDIGO 與 KDOQI 評論文章。',
+		kdigoUrl: 'https://kdigo.org/guidelines/iga-nephropathy/',
+		match: /KDIGO[^。\n]{0,20}IgA/,
+	},
+	{
+		id: 'tx',
+		name: '腎臟移植候選人（Transplant Candidate）',
+		current: '2020 正式版',
+		status: '官網未列出進行中的更新。',
+		kdigoUrl: 'https://kdigo.org/guidelines/transplant-candidate/',
+		match: /KDIGO[^。\n]{0,20}(Transplant|移植)/,
+	},
+];
+
+const CONFERENCE = {
+	match: /KDIGO[^。\n]{0,30}(Controvers|共識會議)/,
+	hfNote: '心衰竭合併 CKD：KDIGO 正在研發第一份正式指引，尚未發表；目前可引用的是 2024 Controversies Conference 報告。',
+	hfUrl: 'https://kdigo.org/guidelines/heart-failure-in-ckd/',
+};
+
+const deepHrefs = new Set(GUIDELINES.flatMap((g) => (g.deepRead ?? []).map((d) => d.href)));
+const related = (re: RegExp) =>
+	pages
+		.filter((p) => re.test(p.body) && !deepHrefs.has(p.href))
+		.sort((a, b) => a.href.localeCompare(b.href));
+
+const cards = GUIDELINES.map((g) => ({ ...g, related: related(g.match) }));
+const confPages = related(CONFERENCE.match);
+---
+
+<!doctype html>
+<html lang="zh-Hant">
+	<head>
+		<BaseHead
+			title={`KDIGO 指引總覽：各指引最新版本與站內詳讀 | ${SITE_TITLE}`}
+			description="KDIGO 腎臟科指引一頁看：CKD 2024 與 2027 用藥更新草案、糖尿病與 CKD、2026 貧血、AKI、血壓、IgAN、移植候選人的目前版本與狀態（正式版或草案），以及本站詳讀文與相關問答。"
+		/>
+		<style>
+			main { width: 720px; max-width: calc(100% - 2em); margin: auto; padding: 3em 1em; }
+			h1 { font-size: 2em; margin-bottom: 0.4em; }
+			.lead { color: rgb(var(--gray)); font-size: 1.05em; line-height: 1.7; margin-bottom: 1.5em; }
+			.note { background: rgba(var(--gray-light), 0.5); border-left: 4px solid var(--accent); padding: 0.8em 1em; border-radius: 6px; font-size: 0.95em; margin: 1em 0 2em; }
+			.toc { display: flex; flex-wrap: wrap; gap: 0.4em 0.8em; margin-bottom: 2em; font-size: 0.95em; }
+			.card { border: 1px solid rgba(var(--gray-light), 1); border-radius: 10px; padding: 1.1em 1.2em; margin: 1.4em 0; }
+			.card h2 { font-size: 1.2em; margin: 0 0 0.5em; }
+			.badge { display: inline-block; font-size: 0.78em; font-weight: 700; padding: 0.1em 0.55em; border-radius: 999px; margin-left: 0.4em; vertical-align: middle; }
+			.badge.final { background: #e3f1ec; color: #0f4a3e; }
+			.badge.draft { background: #fdf0dc; color: #8a4b00; }
+			dl { margin: 0; display: grid; grid-template-columns: 6.5em 1fr; gap: 0.35em 0.6em; font-size: 0.95em; }
+			dt { font-weight: 700; color: rgb(var(--gray-dark)); }
+			dd { margin: 0; }
+			details { margin-top: 0.8em; font-size: 0.95em; }
+			summary { cursor: pointer; color: var(--accent); }
+			details ul { margin: 0.5em 0 0; padding-left: 1.2em; }
+			details li { margin: 0.2em 0; }
+			.meta { margin-top: 3em; font-size: 0.9em; color: rgb(var(--gray)); }
+			@media (max-width: 480px) { dl { grid-template-columns: 1fr; } dt { margin-top: 0.4em; } }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>KDIGO 指引總覽</h1>
+			<p class="lead">本站文章引用的 KDIGO 指引，一頁看：每份指引目前的正式版本、是否有草案或更新進行中，以及本站的詳讀文與相關問答。</p>
+
+			<div class="note">
+				<strong>使用說明</strong>：「狀態」欄依 <a href="https://kdigo.org/guidelines/" target="_blank" rel="noopener">KDIGO 官網</a>逐頁查核（查核日 {CHECKED}）。<strong>草案不是正式建議</strong>，定稿內容可能改變；臨床使用請以正式版原文為準。本頁只做導覽，不另提出醫療建議。
+			</div>
+
+			<nav class="toc" aria-label="指引目錄">
+				{cards.map((g) => <a href={`#${g.id}`}>{g.name.split('（')[0]}</a>)}
+				<a href="#conference">共識會議報告</a>
+			</nav>
+
+			{cards.map((g) => (
+				<section class="card" id={g.id}>
+					<h2>
+						{g.name}
+						{g.draft ? <span class="badge draft">更新草案中</span> : <span class="badge final">正式版</span>}
+					</h2>
+					<dl>
+						<dt>目前正式版</dt>
+						<dd>{g.current}</dd>
+						<dt>狀態</dt>
+						<dd>{g.status}</dd>
+						<dt>官網</dt>
+						<dd><a href={g.kdigoUrl} target="_blank" rel="noopener">kdigo.org 指引頁</a></dd>
+						<dt>本站詳讀</dt>
+						<dd>
+							{g.deepRead ? g.deepRead.map((d) => <a href={d.href}>{d.label}</a>) : <span>尚無（規劃中）</span>}
+						</dd>
+					</dl>
+					{g.related.length > 0 && (
+						<details>
+							<summary>站內引用此指引的文章（{g.related.length} 篇）</summary>
+							<ul>
+								{g.related.map((p) => <li><a href={p.href}>{p.title}</a></li>)}
+							</ul>
+						</details>
+					)}
+				</section>
+			))}
+
+			<section class="card" id="conference">
+				<h2>KDIGO 共識會議報告（Controversies Conference）<span class="badge draft">非分級指引</span></h2>
+				<p>共識會議報告整理專家意見與研究缺口，<strong>不是有證據分級的臨床指引</strong>，引用時語氣應比正式指引保守。</p>
+				<p>{CONFERENCE.hfNote}（<a href={CONFERENCE.hfUrl} target="_blank" rel="noopener">官網</a>）</p>
+				{confPages.length > 0 && (
+					<details>
+						<summary>站內引用共識會議報告的文章（{confPages.length} 篇）</summary>
+						<ul>
+							{confPages.map((p) => <li><a href={p.href}>{p.title}</a></li>)}
+						</ul>
+					</details>
+				)}
+			</section>
+
+			<div class="meta">
+				狀態查核日：{CHECKED} ｜ 相關文章清單依站內內文自動整理 ｜ <a href="/editorial-policy/">編輯方針</a>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
