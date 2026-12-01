@@ -100,7 +100,7 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		title: '【腎友】洗腎後，還可以有性生活嗎？',
 		firstoryStoryId: 'cmx5btkyd01e701x7fnsb21h2',
 		youtubeId: 'OkVndg3AxoY',
-		// appleEpisodeId：2026-12-02 iTunes lookup 尚未同步，待補
+		appleEpisodeId: '1000805150802', // 2026-12-02 取自 iTunes lookup API
 	},
 };
 
