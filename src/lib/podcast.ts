@@ -88,6 +88,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: '_i2inwWaS2w',
 		appleEpisodeId: '1000804849706', // 2026-11-30 取自 iTunes lookup API
 	},
+	'/blog/icraki-ihd-vs-crrt-critically-ill-aki/': {
+		episode: 'EP10',
+		title: '【臨床】重症 AKI：先用 IHD 還是 CRRT？',
+		firstoryStoryId: 'cmx4oc4tt00uv01x760wc9htb',
+		youtubeId: '7jRP-KD1XEc',
+		appleEpisodeId: '1000805050709', // 2026-12-01 取自 iTunes lookup API
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
