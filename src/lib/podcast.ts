@@ -95,6 +95,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: '7jRP-KD1XEc',
 		appleEpisodeId: '1000805050709', // 2026-12-01 取自 iTunes lookup API
 	},
+	'/sexual-health/t03-sexual-activity-safety/': {
+		episode: 'EP11',
+		title: '【腎友】洗腎後，還可以有性生活嗎？',
+		firstoryStoryId: 'cmx5btkyd01e701x7fnsb21h2',
+		youtubeId: 'OkVndg3AxoY',
+		// appleEpisodeId：2026-12-02 iTunes lookup 尚未同步，待補
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {

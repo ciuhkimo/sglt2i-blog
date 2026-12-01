@@ -28,6 +28,7 @@ const embedSrc = ep ? `https://open.firstory.fm/embed/story/${ep.firstoryStoryId
 			<span aria-hidden="true">｜</span>
 			<a href="/listen/#podcast">其他收聽平台</a>
 		</p>
+		<p class="podcast-disclosure">本節目採 AI 合成語音呈現；醫學內容經主持醫師審閱。</p>
 	</aside>
 )}
 
@@ -91,6 +92,11 @@ const embedSrc = ep ? `https://open.firstory.fm/embed/story/${ep.firstoryStoryId
 	.podcast-links {
 		margin: 0.8em 0 0;
 		font-size: 0.9em;
+	}
+	.podcast-disclosure {
+		margin: 0.5em 0 0;
+		font-size: 0.8em;
+		color: rgb(var(--gray));
 	}
 	@media print {
 		.podcast-episode {
