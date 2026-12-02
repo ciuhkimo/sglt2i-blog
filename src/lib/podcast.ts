@@ -107,7 +107,7 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		title: '【臨床】糖尿病腎臟病四柱療法，如何排序？',
 		firstoryStoryId: 'cmx5sefn202hj01xj12zl41fb',
 		youtubeId: 'X277NweUjlg',
-		// appleEpisodeId：Apple 已上架，2026-12-02 lookup API 尚未列出 EP12；取得後補上
+		appleEpisodeId: '1000805207969', // 2026-12-02 取自 iTunes lookup API
 	},
 };
 
