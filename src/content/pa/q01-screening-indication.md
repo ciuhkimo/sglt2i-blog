@@ -4,11 +4,11 @@ title: 何時該篩 PA：哪些 HTN 必須篩檢
 category: Screening
 version: v1.1
 status: ""
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 next_review: 2027-05-09
 seo_title: "何時該篩 PA？台灣腎臟科 ARR 篩檢適應症（2025 Endocrine Society + Taipei Positional Paper 整合）"
 description: "結合 2025 Endocrine Society guideline 的 universal screening 立場、2024 ESC HTN guideline、2025 Taipei Positional Paper、與台灣 underdiagnosis 數據，給區域醫院腎臟科可落地的 PA 篩檢決策框架。"
-quick_answer: "目前所有 confirmed hypertension 都應被考慮至少一次 PA 篩檢；若無法 universal screening，最低限度必篩：resistant HTN、HTN + 自發/利尿劑誘發低血鉀、young-onset HTN <40、adrenal incidentaloma + HTN、HTN + OSA 且有風險增強因子、HTN + AF / cardioembolic stroke。低血鉀應先矯正至檢驗室參考範圍（不是一律補到 4.0；首篩陰性且有低血鉀 → 矯正後擇日重測）；干擾藥依安全性與可行性處理：可不停藥先篩，或採 minimal withdrawal（停 MRA + ENaC inhibitor 4 週）——停藥不是初篩的必備條件，陰性但仍高度懷疑再評估調藥重測。"
+quick_answer: "目前所有 confirmed hypertension 都應被考慮至少一次 PA 篩檢；若無法 universal screening，最低限度必篩：resistant HTN、HTN + 自發/利尿劑誘發低血鉀、young-onset HTN <40、adrenal incidentaloma + HTN、HTN + OSA 且有風險增強因子、HTN + AF / cardioembolic stroke。低血鉀應先矯正至檢驗室參考範圍（不是一律補到 4.0；首篩陰性且有低血鉀 → 矯正後擇日重測）；干擾藥依安全性與可行性處理：可不停藥先篩，或採 minimal withdrawal（停 MRA + ENaC inhibitor 4 週、β-blocker + 中樞 α2-agonist 2 週）——停藥不是初篩的必備條件，陰性但仍高度懷疑再評估調藥重測。"
 tags:
   - PA
   - decision-note
@@ -18,7 +18,7 @@ tags:
 ---
 
 > **💡 一句話結論**
-> 目前所有 confirmed hypertension 都應被考慮至少一次 **原發性醛固酮（Primary aldosteronism, PA）** 篩檢。若資源無法 universal screening，**最低限度必篩**：resistant HTN、HTN + 自發/利尿劑誘發低血鉀、young-onset HTN <40 歲、adrenal incidentaloma + HTN、HTN + OSA 且有風險增強因子（hypoK / resistant / young / moderate-severe）、HTN + AF 或 cardioembolic stroke、sustained BP >150/100、PA / 早發 HTN/CVA 家族史。低血鉀應先矯正至**檢驗室參考範圍**（不是一律補到 4.0）；首篩陰性且有低血鉀 → 矯正後擇日重測。2025 ES 對干擾藥採**依安全性與可行性**處理（no withdrawal / minimal withdrawal / ideal full withdrawal）：可不停藥先篩；minimal withdrawal（停 MRA + ENaC inhibitor 4 週）是其中一種策略，**不是初篩的必備條件**；陰性但仍高度懷疑，再評估調藥重測。
+> 目前所有 confirmed hypertension 都應被考慮至少一次 **原發性醛固酮（Primary aldosteronism, PA）** 篩檢。若資源無法 universal screening，**最低限度必篩**：resistant HTN、HTN + 自發/利尿劑誘發低血鉀、young-onset HTN <40 歲、adrenal incidentaloma + HTN、HTN + OSA 且有風險增強因子（hypoK / resistant / young / moderate-severe）、HTN + AF 或 cardioembolic stroke、sustained BP >150/100、PA / 早發 HTN/CVA 家族史。低血鉀應先矯正至**檢驗室參考範圍**（不是一律補到 4.0）；首篩陰性且有低血鉀 → 矯正後擇日重測。2025 ES 對干擾藥採**依安全性與可行性**處理（no withdrawal / minimal withdrawal / ideal full withdrawal）：可不停藥先篩；minimal withdrawal（停 MRA + ENaC inhibitor 4 週、β-blocker + 中樞 α2-agonist 2 週）是其中一種策略，**不是初篩的必備條件**；陰性但仍高度懷疑，再評估調藥重測。
 
 > **📝 文件層級分辨**
 > **指引建議（guideline recommendation）** ≠ **臨床實務（clinical practice）** ≠ **政策現況（NHI coverage）**。本文以 2025 Endocrine Society Clinical Practice Guideline (Adler GK et al., JCEM 2025, **PMID 40658480**) 為主軸；2024 ESC、2025 Taipei Positional Paper、2017/2024 TSA 共識為對照。截至 2026-05-08，台灣 NHI 對 PA 篩檢仍要求臨床懷疑佐證；universal screening 為國際指引建議，**未進入台灣健保政策**。
@@ -31,7 +31,7 @@ tags:
 
 對台灣區域醫院腎臟科實務的雙軌策略：**第一軌**——下列 6 類絕對不能漏的「**必篩高風險族群**」；**第二軌**——新診斷且尚未複雜用藥的 HTN，可在資源允許下做 ARR + renin，朝 universal 靠齊。
 
-低血鉀會抑制 aldosterone、造成偽陰性，應先矯正至**檢驗室參考範圍**（不是一律補到 4.0）；若首篩陰性且有低血鉀，矯正後擇日重測。2025 ES 不再要求所有病人先停藥——干擾藥**依安全性與可行性**處理，可採 **no withdrawal**（不撤藥直接抽）或 **minimal withdrawal**（停 MRA + ENaC inhibitor 4 週），由醫師判斷；其他 diuretics 多屬 **ideal full withdrawal** 範圍，依臨床懷疑度與安全性決定是否停藥重測。陽性結果分流：**overt biochemical positivity**（自發 hypoK + PRA 明顯 suppressed + PAC：immunoassay >20 ng/dL 或 LC-MS/MS >15 ng/dL）可免做 confirmatory test，後續依**手術意願**分流——考慮手術 → CT ± AVS（confirmatory test 詳見 [Q3](/pa/q03-confirmation-test/)、AVS 詳見 [Q4](/pa/q04-lateralization-avs/)）；不考慮手術 / 不適合手術 → 直接啟動 MRA 治療；中度陽性做 confirmation；陰性但臨床高度懷疑 → 低血鉀矯正至參考範圍，並評估是否調藥（minimal/full withdrawal）後擇日重做。
+低血鉀會抑制 aldosterone、造成偽陰性，應先矯正至**檢驗室參考範圍**（不是一律補到 4.0）；若首篩陰性且有低血鉀，矯正後擇日重測。2025 ES 不再要求所有病人先停藥——干擾藥**依安全性與可行性**處理，可採 **no withdrawal**（不撤藥直接抽）或 **minimal withdrawal**（停 MRA + ENaC inhibitor 4 週、β-blocker + 中樞 α2-agonist 2 週），由醫師判斷；其他 diuretics（4 週）及 ACEi/ARB、DHP-CCB、SGLT2i（2 週）屬 **ideal full withdrawal** 範圍，依臨床懷疑度與安全性決定是否停藥重測。陽性結果分流：**overt biochemical positivity**（自發 hypoK + PRA 明顯 suppressed + PAC：immunoassay >20 ng/dL 或 LC-MS/MS >15 ng/dL）可免做 confirmatory test，後續依**手術意願**分流——考慮手術 → CT ± AVS（confirmatory test 詳見 [Q3](/pa/q03-confirmation-test/)、AVS 詳見 [Q4](/pa/q04-lateralization-avs/)）；不考慮手術 / 不適合手術 → 直接啟動 MRA 治療；中度陽性做 confirmation；陰性但臨床高度懷疑 → 低血鉀矯正至參考範圍，並評估是否調藥（minimal/full withdrawal）後擇日重做。
 
 ---
 
@@ -55,7 +55,7 @@ tags:
 |---|---|---|
 | 篩檢對象 | 高風險族群（resistant、HTN+hypoK、incidentaloma、OSA、early-onset、家族史）| **所有 HTN** |
 | 強度 | 高風險族群 strong recommendation | universal **conditional / weak** |
-| Drug washout | 大多需停藥 | **三層策略**：no withdrawal / minimal（停 MRA + ENaC inhibitor 4 週）/ ideal full（再加停 other diuretics 4 週） |
+| Drug washout | 大多需停藥 | **三層策略**：no withdrawal / minimal（停 MRA + ENaC inhibitor 4 週、β-blocker + central α2-agonist 2 週）/ ideal full（再加停 other diuretics 4 週；ACEi/ARB、DHP-CCB、SGLT2i 2 週） |
 | Confirmation | 幾乎所有陽性都要做 | Overt biochemical positivity 可免 confirmation；後續依**手術意願**分流（CT/AVS vs 直接 MRA） |
 | K⁺ 矯正 | 強調 | 強調，且明文：先補 K⁺ 再重做 |
 | OSA | 列入指標族群 | Table 3 未把 OSA 單獨列為 prevalence subgroup（evidence framing 改變，需依 enhancer 判讀）|
@@ -233,10 +233,10 @@ tags:
 
 **Layer 2 — Minimal withdrawal**（依安全性與可行性選用；不是初篩的必備條件）
 - 停 MRA + ENaC inhibitor **4 週**
-- 視情況再停 β-blocker / central α2-agonist 2 週
+- 停 β-blocker / central α2-agonist **2 週**（2025 ES 表 6）
 
 **Layer 3 — Ideal full withdrawal**（高 pretest probability + 初次邊緣陰性 + 安全可行時）
-- Layer 2 + 加停其他 diuretics 4 週
+- Layer 2 + 加停其他 diuretics 4 週；ACEi/ARB、DHP-CCB、SGLT2i 停 2 週（2025 ES 表 6）
 - 一般初次篩檢**不需要**走到這層
 
 **反向判讀**（重要紀律）：若服 ACEi/ARB 但 renin 仍 suppressed + PAC 高 → PA 診斷反而**更確立**，不必一定要停藥重測。
@@ -252,7 +252,7 @@ flowchart TD
     B -->|NO| D{新診斷 HTN?}
     D -->|YES| E[建議 ARR 對齊 2025 ES universal<br/>需與病人說明非健保強制]
     D -->|NO| F[繼續標準 HTN 治療<br/>日後出現指標再篩]
-    C --> G[抽血前準備:<br/>1. 低 K+ 矯正至參考範圍<br/>2. 干擾藥依安全性/可行性:<br/>可不停藥先篩, 或 minimal withdrawal<br/>停 MRA + ENaC inhibitor 4 週<br/>3. 其他 diuretics 視臨床懷疑度決定<br/>4. 晨起坐姿採檢]
+    C --> G[抽血前準備:<br/>1. 低 K+ 矯正至參考範圍<br/>2. 干擾藥依安全性/可行性:<br/>可不停藥先篩, 或 minimal withdrawal<br/>停 MRA + ENaC inhibitor 4 週<br/>β-blocker + 中樞 α2-agonist 2 週<br/>3. 其他 diuretics 視臨床懷疑度決定<br/>4. 晨起坐姿採檢]
     E --> G
     G --> H{ARR 結果}
     H -->|Overt biochemical positivity<br/>自發 hypoK + PRA suppressed +<br/>PAC: immunoassay >20 / LC-MS/MS >15 ng/dL| I{考慮手術?}
@@ -393,7 +393,7 @@ flowchart TD
 
 ### Q：「我抽血前要停哪些藥？」
 
-> **不是每個人都要先停藥。** 很多人可以照常吃藥先抽血篩檢；要不要停、停哪些，由醫師依安全性與可行性判斷。如果你正在吃 spironolactone / eplerenone 或 amiloride / triamterene，醫師可能會考慮先停約 4 週再驗；如果第一次結果正常、但醫師仍高度懷疑，也可能再調整用藥後重驗。**如果血鉀偏低，抽血前要先補到正常範圍。** **不要自己突然停降壓藥**。
+> **不是每個人都要先停藥。** 很多人可以照常吃藥先抽血篩檢；要不要停、停哪些，由醫師依安全性與可行性判斷。如果你正在吃 spironolactone / eplerenone 或 amiloride / triamterene，醫師可能會考慮先停約 4 週再驗；β-blocker 或 clonidine 這類藥則可能考慮先停約 2 週；如果第一次結果正常、但醫師仍高度懷疑，也可能再調整用藥後重驗。**如果血鉀偏低，抽血前要先補到正常範圍。** **不要自己突然停降壓藥**。
 
 ---
 
