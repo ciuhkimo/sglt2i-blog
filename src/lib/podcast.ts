@@ -109,6 +109,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'X277NweUjlg',
 		appleEpisodeId: '1000805207969', // 2026-12-02 取自 iTunes lookup API
 	},
+	'/patient/exercise-ckd-dialysis/': {
+		episode: 'EP13',
+		title: '【腎友】腎臟不好，還可以運動嗎？',
+		firstoryStoryId: 'cmx6r9nyg041601ve8dev8xki',
+		youtubeId: '7exbw_qESzw',
+		appleEpisodeId: '1000805356632', // 2026-12-03 取自 iTunes lookup API
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
