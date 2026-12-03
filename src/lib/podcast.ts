@@ -116,6 +116,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: '7exbw_qESzw',
 		appleEpisodeId: '1000805356632', // 2026-12-03 取自 iTunes lookup API
 	},
+	'/pa/q01-screening-indication/': {
+		episode: 'EP14',
+		title: '【臨床】血壓降不下來，要懷疑原發性醛固酮症嗎？',
+		firstoryStoryId: 'cmx7kfcip00lg01xf8r5238tb',
+		youtubeId: 'RQmjuaV-OB8',
+		appleEpisodeId: '1000805473437', // 2026-12-03 取自 iTunes lookup API
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
