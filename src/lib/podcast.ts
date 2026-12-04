@@ -137,6 +137,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: '_3OMyyDhs8w', // 2026-12-04 EP16 v0.5 換版（舊 k7DVohJZHcU）
 		appleEpisodeId: '1000805639428', // 2026-12-04 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
 	},
+	'/patient/diet-ckd-basics/': {
+		episode: 'EP17',
+		title: '【腎友】腎臟不好，水果真的不能吃嗎？',
+		firstoryStoryId: 'cmx8uyf3z00i901025q8r0hl6',
+		youtubeId: 'HD29wfrGfk8',
+		appleEpisodeId: '1000805681570', // 2026-12-04 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
