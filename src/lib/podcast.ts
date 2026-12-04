@@ -134,7 +134,7 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		episode: 'EP16',
 		title: '【臨床】非糖尿病 CKD，該加 finerenone 嗎？',
 		firstoryStoryId: 'cmx8n38rd09gv01xm9tcbdir4',
-		youtubeId: 'k7DVohJZHcU',
+		youtubeId: '_3OMyyDhs8w', // 2026-12-04 EP16 v0.5 換版（舊 k7DVohJZHcU）
 		appleEpisodeId: '1000805639428', // 2026-12-04 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
 	},
 };
