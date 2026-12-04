@@ -130,6 +130,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'ovE10tr8b6s',
 		appleEpisodeId: '1000805598280', // 2026-12-04 取自 iTunes lookup API
 	},
+	'/finerenone/q06-landmark-trial-evidence/': {
+		episode: 'EP16',
+		title: '【臨床】非糖尿病 CKD，該加 finerenone 嗎？',
+		firstoryStoryId: 'cmx8n38rd09gv01xm9tcbdir4',
+		youtubeId: 'k7DVohJZHcU',
+		appleEpisodeId: '1000805639428', // 2026-12-04 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
