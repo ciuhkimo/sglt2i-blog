@@ -123,6 +123,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'RQmjuaV-OB8',
 		appleEpisodeId: '1000805473437', // 2026-12-03 取自 iTunes lookup API
 	},
+	'/patient/travel-dialysis-transplant/': {
+		episode: 'EP15',
+		title: '【腎友】洗腎後還可以出國旅行嗎？',
+		firstoryStoryId: 'cmx8eq7si01ub01xf2jlbdqj2',
+		youtubeId: 'ovE10tr8b6s',
+		appleEpisodeId: '1000805598280', // 2026-12-04 取自 iTunes lookup API
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
