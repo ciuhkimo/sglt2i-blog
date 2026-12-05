@@ -1,9 +1,31 @@
 ---
+import YouTubeSubscribe from './YouTubeSubscribe.astro';
 const today = new Date();
 ---
 
 <footer>
-	<p>&copy; {today.getFullYear()} Nephro Decisions. 保留所有權利。｜<a href="/editorial-policy/">編輯方針</a>｜<a href="/disclaimer/">醫療免責聲明</a>｜<a href="/privacy/">隱私權政策</a>｜<a href="/accessibility/">無障礙</a>｜<a href="/listen/">通勤收聽</a>｜<a href="/subscribe/">訂閱</a>｜<a href="/rss.xml">RSS</a>｜<a href="mailto:cayman.schools.2@icloud.com">聯絡信箱</a></p>
+	<nav class="footer-follow" aria-label="追蹤 Nephro Decisions">
+		<p class="footer-follow-title">追蹤 Nephro Decisions</p>
+		<ul>
+			<li>
+				<span class="ff-kind">YouTube 影音</span>
+				<YouTubeSubscribe placement="footer" variant="inline" />
+			</li>
+			<li>
+				<span class="ff-kind">Podcast</span>
+				<a href="/listen/#podcast" data-nd-cta="podcast_listen" data-cta-placement="footer" data-cta-platform="listen_page">收聽與追蹤節目</a>
+			</li>
+			<li>
+				<span class="ff-kind">電子報</span>
+				<a href="/subscribe/">Email 訂閱新文章</a>
+			</li>
+			<li>
+				<span class="ff-kind">RSS</span>
+				<a href="/rss.xml">網站文章 RSS</a>
+			</li>
+		</ul>
+	</nav>
+	<p>&copy; {today.getFullYear()} Nephro Decisions. 保留所有權利。｜<a href="/editorial-policy/">編輯方針</a>｜<a href="/disclaimer/">醫療免責聲明</a>｜<a href="/privacy/">隱私權政策</a>｜<a href="/accessibility/">無障礙</a>｜<a href="/listen/">通勤收聽</a>｜<a href="mailto:cayman.schools.2@icloud.com">聯絡信箱</a></p>
 </footer>
 
 <script>
@@ -103,6 +125,21 @@ const today = new Date();
 			});
 		});
 
+		// 2d. YouTube 訂閱與 Podcast 收聽入口（2026-12-05 導流優化）。
+		// youtube_subscribe_click／podcast_listen_click，placement：homepage／footer／article／podcast_hub。
+		// 與上面的 podcast_click 並存（文章內單集連結兩個事件都會送）：podcast_click 保留既有報表的連續性，
+		// 新事件專看各入口位置的導流成效。只記點擊，不代表實際訂閱或收聽完成。
+		document.querySelectorAll('[data-nd-cta]').forEach((el) => {
+			el.addEventListener('click', () => {
+				track(`${el.dataset.ndCta}_click`, {
+					placement: el.dataset.ctaPlacement || 'unknown',
+					platform: el.dataset.ctaPlatform || 'unknown',
+					destination: el.getAttribute('href') || '',
+					page_path: location.pathname,
+				});
+			});
+		});
+
 		// 3. 衛教影片首次播放（每頁每支影片只記一次，避免暫停/續播灌量）
 		document.querySelectorAll('video').forEach((v) => {
 			let fired = false;
@@ -157,6 +194,40 @@ const today = new Date();
 	}
 	footer a {
 		color: rgb(var(--gray));
+	}
+	.footer-follow {
+		max-width: 720px;
+		margin: 0 auto 1.2em;
+		padding-bottom: 1em;
+		border-bottom: 1px solid rgb(var(--gray-light));
+	}
+	.footer-follow-title {
+		margin: 0 0 0.5em;
+		font-weight: 700;
+		color: rgb(var(--gray-dark));
+	}
+	.footer-follow ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.5em 1.6em;
+	}
+	.footer-follow li {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5em;
+		min-height: 44px;
+	}
+	.ff-kind {
+		font-size: 0.85em;
+		color: rgb(var(--gray));
+	}
+	.footer-follow a {
+		color: var(--accent-dark);
+		font-weight: 600;
 	}
 	.mermaid-container,
 	.mermaid {

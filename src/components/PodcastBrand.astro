@@ -1,0 +1,122 @@
+---
+// 首頁 Podcast／YouTube 品牌入口（2026-12-05）。只放連結：不嵌入播放器、不自動播放、
+// 不顯示訂閱數或集數（避免硬編碼過期數字）。
+import YouTubeSubscribe from './YouTubeSubscribe.astro';
+---
+
+<section class="podcast-brand" aria-labelledby="podcast-brand-title">
+	<div class="pb-head">
+		<img src="/favicon.svg" alt="" width="56" height="56" class="pb-logo" loading="lazy" decoding="async" />
+		<div>
+			<h2 id="podcast-brand-title">用聽的，學習腎臟醫學</h2>
+			<p class="pb-name">Nephro Decisions｜腎臟科臨床決策 Podcast</p>
+		</div>
+	</div>
+	<p class="pb-lead">以實證醫學為基礎，分享腎臟科臨床決策與腎友衛教，讓醫學知識更貼近臨床與日常生活。</p>
+	<ul class="pb-actions">
+		<li><YouTubeSubscribe placement="homepage" /></li>
+		<li>
+			<a class="pb-btn pb-btn--primary" href="/listen/#podcast" data-nd-cta="podcast_listen" data-cta-placement="homepage" data-cta-platform="listen_page">
+				<span aria-hidden="true">🎧</span> Podcast 收聽
+			</a>
+		</li>
+		<li><a class="pb-btn" href="/listen/#series-clinical">臨床決策系列</a></li>
+		<li><a class="pb-btn" href="/listen/#series-patient">腎友衛教系列</a></li>
+	</ul>
+</section>
+
+<style>
+	.podcast-brand {
+		margin: 2em 0;
+		padding: 1.5em 1.4em;
+		background: var(--accent-light);
+		border: 1px solid #cfe3dc;
+		border-radius: 14px;
+	}
+	.pb-head {
+		display: flex;
+		align-items: center;
+		gap: 0.9em;
+	}
+	.pb-logo {
+		flex: none;
+		border-radius: 12px;
+	}
+	.pb-head h2 {
+		margin: 0;
+		font-size: 1.35em;
+		line-height: 1.35;
+		color: var(--accent-dark);
+	}
+	.pb-name {
+		margin: 0.15em 0 0;
+		font-size: 0.95em;
+		font-weight: 600;
+		color: rgb(var(--gray-dark));
+	}
+	.pb-lead {
+		margin: 0.9em 0 1em;
+		line-height: 1.7;
+		color: rgb(var(--gray-dark));
+	}
+	.pb-actions {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6em;
+	}
+	.pb-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35em;
+		min-height: 44px;
+		box-sizing: border-box;
+		padding: 0.55em 1em;
+		border: 1.5px solid var(--accent);
+		border-radius: 999px;
+		background: #fff;
+		color: var(--accent-dark);
+		font-weight: 600;
+		text-decoration: none;
+		line-height: 1.3;
+	}
+	.pb-btn--primary {
+		background: var(--accent);
+		color: #fff;
+	}
+	.pb-btn:hover,
+	.pb-btn:focus-visible {
+		background: var(--accent-dark);
+		border-color: var(--accent-dark);
+		color: #fff;
+	}
+	.pb-btn:focus-visible {
+		outline: 3px solid var(--accent);
+		outline-offset: 2px;
+	}
+	@media (max-width: 520px) {
+		.podcast-brand {
+			padding: 1.2em 1em;
+		}
+		.pb-logo {
+			width: 44px;
+			height: 44px;
+			border-radius: 10px;
+		}
+		.pb-head h2 {
+			font-size: 1.2em;
+		}
+		.pb-actions li {
+			flex: 1 1 100%;
+		}
+		.pb-actions li:nth-child(n + 3) {
+			flex: 1 1 calc(50% - 0.3em);
+		}
+		.pb-actions :global(a) {
+			width: 100%;
+			justify-content: center;
+		}
+	}
+</style>

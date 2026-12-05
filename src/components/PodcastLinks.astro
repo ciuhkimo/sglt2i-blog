@@ -1,6 +1,7 @@
 ---
 // 節目層級的收聽入口（首頁、/listen/）。只放連結，不嵌入第三方播放器。
-import { PODCAST_SHOW, PODCAST_EPISODES } from '../lib/podcast';
+import { PODCAST_SHOW, PODCAST_EPISODES, YOUTUBE_CHANNEL, episodeSeries } from '../lib/podcast';
+import YouTubeSubscribe from './YouTubeSubscribe.astro';
 
 interface Props {
 	heading?: string;
@@ -9,21 +10,42 @@ interface Props {
 const { heading = '🎙️ 用聽的：Nephro Decisions Podcast', headingLevel = 'h2' } = Astro.props;
 const Heading = headingLevel;
 const episodes = Object.entries(PODCAST_EPISODES);
+// 依標題前綴分系列；集數由資料自動產生，不硬編碼。
+const SERIES = [
+	{ id: 'series-clinical', key: 'clinical', title: '臨床決策系列', desc: '給醫療同業：腎臟科臨床決策題。' },
+	{ id: 'series-patient', key: 'patient', title: '腎友衛教系列', desc: '給腎友與家屬：白話衛教。' },
+	{ id: 'series-other', key: 'other', title: '其他單集', desc: '' },
+] as const;
+const grouped = SERIES.map((s) => ({ ...s, items: episodes.filter(([, ep]) => episodeSeries(ep.title) === s.key) })).filter((s) => s.items.length > 0);
+const SubHeading = headingLevel === 'h2' ? 'h3' : 'h4';
 ---
 
 <section class="podcast-links-block" id="podcast">
 	<Heading>{heading}</Heading>
 	<p class="podcast-lead">把網站上的臨床決策與腎友衛教，做成可以通勤時聽的單集。每集都對應一篇網站原文，數字與劑量請以文字版為準。</p>
 	<ul class="podcast-platforms">
-		{PODCAST_SHOW.links.map((l) => (
-			<li><a href={l.href} target="_blank" rel="noopener" data-podcast-platform={l.label.toLowerCase().replace(/\s+/g, '_')} data-podcast-episode="show">{l.label}</a></li>
-		))}
+		{PODCAST_SHOW.links.map((l) => {
+			const platform = l.label.toLowerCase().replace(/\s+/g, '_');
+			return (
+				<li><a href={l.href} target="_blank" rel="noopener" data-podcast-platform={platform} data-podcast-episode="show" data-nd-cta="podcast_listen" data-cta-placement="podcast_hub" data-cta-platform={platform}>{l.label}</a></li>
+			);
+		})}
 	</ul>
-	<ul class="podcast-episode-list">
-		{episodes.map(([path, ep]) => (
-			<li><span class="ep-label">{ep.episode}</span> <a href={path} data-podcast-platform="article" data-podcast-episode={ep.episode}>{ep.title}</a></li>
-		))}
-	</ul>
+	<div class="podcast-yt-row">
+		<YouTubeSubscribe placement="podcast_hub" />
+		<a class="podcast-yt-playlist" href={YOUTUBE_CHANNEL.playlistUrl} target="_blank" rel="noopener" data-nd-cta="podcast_listen" data-cta-placement="podcast_hub" data-cta-platform="youtube_playlist">YouTube 全集播放清單</a>
+	</div>
+	{grouped.map((g) => (
+		<div class="podcast-series" id={g.id}>
+			<SubHeading class="podcast-series-title">{g.title}</SubHeading>
+			{g.desc && <p class="podcast-series-desc">{g.desc}</p>}
+			<ul class="podcast-episode-list">
+				{g.items.map(([path, ep]) => (
+					<li><span class="ep-label">{ep.episode}</span> <a href={path} data-podcast-platform="article" data-podcast-episode={ep.episode}>{ep.title}</a></li>
+				))}
+			</ul>
+		</div>
+	))}
 </section>
 
 <style>
@@ -58,6 +80,32 @@ const episodes = Object.entries(PODCAST_EPISODES);
 		border-radius: 999px;
 		text-decoration: none;
 		font-size: 0.95em;
+	}
+	.podcast-yt-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.6em 1em;
+		margin: 0.4em 0 0.6em;
+	}
+	.podcast-yt-playlist {
+		color: var(--accent-dark);
+	}
+	.podcast-series {
+		margin-top: 1.2em;
+		scroll-margin-top: 1em;
+	}
+	.podcast-series-title {
+		font-size: 1.1em;
+		margin: 0 0 0.2em;
+		color: var(--accent-dark);
+		border: none;
+		padding: 0;
+	}
+	.podcast-series-desc {
+		margin: 0;
+		font-size: 0.9em;
+		color: rgb(var(--gray));
 	}
 	.podcast-episode-list {
 		padding-left: 1.2em;

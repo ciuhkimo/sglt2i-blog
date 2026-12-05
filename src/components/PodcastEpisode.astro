@@ -2,6 +2,7 @@
 // 文章內的 Podcast 單集區塊。隱私：Firstory 播放器「點了才載入」，
 // 載入前不連線第三方；YouTube 只放連結、不嵌入。（Chang 2026-11-28 選定方案 A）
 import { episodeForPath } from '../lib/podcast';
+import YouTubeSubscribe from './YouTubeSubscribe.astro';
 
 const ep = episodeForPath(Astro.url.pathname);
 const embedSrc = ep ? `https://open.firstory.fm/embed/story/${ep.firstoryStoryId}` : '';
@@ -12,21 +13,25 @@ const embedSrc = ep ? `https://open.firstory.fm/embed/story/${ep.firstoryStoryId
 		<p class="podcast-kicker">🎙️ Podcast {ep.episode}</p>
 		<p class="podcast-title">{ep.title}</p>
 		<div class="podcast-player" data-src={embedSrc} data-title={`Nephro Decisions ${ep.episode} 播放器`}>
-			<button type="button" class="podcast-load" data-podcast-platform="firstory_embed" data-podcast-episode={ep.episode}>▶ 播放 Podcast</button>
+			<button type="button" class="podcast-load" data-podcast-platform="firstory_embed" data-podcast-episode={ep.episode} data-nd-cta="podcast_listen" data-cta-placement="article" data-cta-platform="firstory_embed">▶ 播放 Podcast</button>
 			<p class="podcast-note">按下後才會載入 Firstory 播放器，Firstory 可能設定自己的 cookie。詳見<a href="/privacy/">隱私權政策</a>。</p>
 		</div>
 		<p class="podcast-links">
-			<a href={`https://open.firstory.fm/story/${ep.firstoryStoryId}`} target="_blank" rel="noopener" data-podcast-platform="firstory">在 Firstory 收聽</a>
+			<a href={`https://open.firstory.fm/story/${ep.firstoryStoryId}`} target="_blank" rel="noopener" data-podcast-platform="firstory" data-nd-cta="podcast_listen" data-cta-placement="article" data-cta-platform="firstory">在 Firstory 收聽</a>
 			<span aria-hidden="true">｜</span>
-			<a href={`https://www.youtube.com/watch?v=${ep.youtubeId}`} target="_blank" rel="noopener" data-podcast-platform="youtube">在 YouTube 觀看</a>
+			<a href={`https://www.youtube.com/watch?v=${ep.youtubeId}`} target="_blank" rel="noopener" data-podcast-platform="youtube" data-nd-cta="podcast_listen" data-cta-placement="article" data-cta-platform="youtube">在 YouTube 觀看</a>
 			{ep.appleEpisodeId && (
 				<>
 					<span aria-hidden="true">｜</span>
-					<a href={`https://podcasts.apple.com/tw/podcast/id6840243327?i=${ep.appleEpisodeId}`} target="_blank" rel="noopener" data-podcast-platform="apple">在 Apple Podcasts 收聽</a>
+					<a href={`https://podcasts.apple.com/tw/podcast/id6840243327?i=${ep.appleEpisodeId}`} target="_blank" rel="noopener" data-podcast-platform="apple" data-nd-cta="podcast_listen" data-cta-placement="article" data-cta-platform="apple">在 Apple Podcasts 收聽</a>
 				</>
 			)}
 			<span aria-hidden="true">｜</span>
 			<a href="/listen/#podcast" data-podcast-platform="listen_page">其他收聽平台</a>
+		</p>
+		<p class="podcast-subscribe">
+			如果這篇內容對您有幫助，歡迎訂閱 Nephro Decisions，持續掌握腎臟醫學與臨床決策知識。
+			<YouTubeSubscribe placement="article" variant="inline" />
 		</p>
 		<p class="podcast-disclosure">本節目採 AI 合成語音呈現；醫學內容經主持醫師審閱。</p>
 	</aside>
@@ -92,6 +97,14 @@ const embedSrc = ep ? `https://open.firstory.fm/embed/story/${ep.firstoryStoryId
 	.podcast-links {
 		margin: 0.8em 0 0;
 		font-size: 0.9em;
+	}
+	.podcast-subscribe {
+		margin: 0.8em 0 0;
+		padding-top: 0.7em;
+		border-top: 1px solid #d5e4df;
+		font-size: 0.9em;
+		line-height: 1.7;
+		color: rgb(var(--gray-dark));
 	}
 	.podcast-disclosure {
 		margin: 0.5em 0 0;
