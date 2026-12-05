@@ -16,12 +16,12 @@ const episodes = Object.entries(PODCAST_EPISODES);
 	<p class="podcast-lead">把網站上的臨床決策與腎友衛教，做成可以通勤時聽的單集。每集都對應一篇網站原文，數字與劑量請以文字版為準。</p>
 	<ul class="podcast-platforms">
 		{PODCAST_SHOW.links.map((l) => (
-			<li><a href={l.href} target="_blank" rel="noopener">{l.label}</a></li>
+			<li><a href={l.href} target="_blank" rel="noopener" data-podcast-platform={l.label.toLowerCase().replace(/\s+/g, '_')} data-podcast-episode="show">{l.label}</a></li>
 		))}
 	</ul>
 	<ul class="podcast-episode-list">
 		{episodes.map(([path, ep]) => (
-			<li><span class="ep-label">{ep.episode}</span> <a href={path}>{ep.title}</a></li>
+			<li><span class="ep-label">{ep.episode}</span> <a href={path} data-podcast-platform="article" data-podcast-episode={ep.episode}>{ep.title}</a></li>
 		))}
 	</ul>
 </section>

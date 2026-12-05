@@ -8,25 +8,25 @@ const embedSrc = ep ? `https://open.firstory.fm/embed/story/${ep.firstoryStoryId
 ---
 
 {ep && (
-	<aside class="podcast-episode no-print" aria-label="Podcast 單集">
+	<aside class="podcast-episode no-print" aria-label="Podcast 單集" data-podcast-episode={ep.episode}>
 		<p class="podcast-kicker">🎙️ Podcast {ep.episode}</p>
 		<p class="podcast-title">{ep.title}</p>
 		<div class="podcast-player" data-src={embedSrc} data-title={`Nephro Decisions ${ep.episode} 播放器`}>
-			<button type="button" class="podcast-load">▶ 播放 Podcast</button>
+			<button type="button" class="podcast-load" data-podcast-platform="firstory_embed" data-podcast-episode={ep.episode}>▶ 播放 Podcast</button>
 			<p class="podcast-note">按下後才會載入 Firstory 播放器，Firstory 可能設定自己的 cookie。詳見<a href="/privacy/">隱私權政策</a>。</p>
 		</div>
 		<p class="podcast-links">
-			<a href={`https://open.firstory.fm/story/${ep.firstoryStoryId}`} target="_blank" rel="noopener">在 Firstory 收聽</a>
+			<a href={`https://open.firstory.fm/story/${ep.firstoryStoryId}`} target="_blank" rel="noopener" data-podcast-platform="firstory">在 Firstory 收聽</a>
 			<span aria-hidden="true">｜</span>
-			<a href={`https://www.youtube.com/watch?v=${ep.youtubeId}`} target="_blank" rel="noopener">在 YouTube 觀看</a>
+			<a href={`https://www.youtube.com/watch?v=${ep.youtubeId}`} target="_blank" rel="noopener" data-podcast-platform="youtube">在 YouTube 觀看</a>
 			{ep.appleEpisodeId && (
 				<>
 					<span aria-hidden="true">｜</span>
-					<a href={`https://podcasts.apple.com/tw/podcast/id6840243327?i=${ep.appleEpisodeId}`} target="_blank" rel="noopener">在 Apple Podcasts 收聽</a>
+					<a href={`https://podcasts.apple.com/tw/podcast/id6840243327?i=${ep.appleEpisodeId}`} target="_blank" rel="noopener" data-podcast-platform="apple">在 Apple Podcasts 收聽</a>
 				</>
 			)}
 			<span aria-hidden="true">｜</span>
-			<a href="/listen/#podcast">其他收聽平台</a>
+			<a href="/listen/#podcast" data-podcast-platform="listen_page">其他收聽平台</a>
 		</p>
 		<p class="podcast-disclosure">本節目採 AI 合成語音呈現；醫學內容經主持醫師審閱。</p>
 	</aside>

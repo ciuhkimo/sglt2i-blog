@@ -84,6 +84,25 @@ const today = new Date();
 			});
 		});
 
+		// 2c. Podcast 收聽點擊（2026-12-05 GSC/GA4 分析：原本只能看到 GA4 內建外連 click，
+		// 分不出平台與集數）。涵蓋文章內 PodcastEpisode 區塊（含「播放」按鈕＝Firstory 內嵌）
+		// 與 PodcastLinks（首頁、/listen/ 的節目層級平台連結及單集文章連結）。
+		// platform：firstory_embed／firstory／youtube／apple／apple_podcasts／rss／listen_page／article
+		// episode：EPxx，節目層級連結為 show。只記點擊，不代表實際收聽完成。
+		// 「播放」按鈕被點後會被 iframe 取代、脫離 DOM，closest() 找不到外層，
+		// 所以按鈕本身也帶 data-podcast-episode。
+		document.querySelectorAll('[data-podcast-platform]').forEach((el) => {
+			el.addEventListener('click', () => {
+				const holder = el.closest('[data-podcast-episode]');
+				track('podcast_click', {
+					platform: el.dataset.podcastPlatform,
+					episode: el.dataset.podcastEpisode || holder?.dataset.podcastEpisode || 'unknown',
+					placement: el.closest('.podcast-links-block') ? 'show_links' : 'article_episode',
+					page_path: location.pathname,
+				});
+			});
+		});
+
 		// 3. 衛教影片首次播放（每頁每支影片只記一次，避免暫停/續播灌量）
 		document.querySelectorAll('video').forEach((v) => {
 			let fired = false;
