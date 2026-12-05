@@ -2,9 +2,9 @@
 question_id: "Q05"
 title: "Cardiorenal 利尿策略"
 category: "心腎交互"
-version: "v1.1"
+version: "v1.2"
 status: ""
-last_updated: 2026-04-22
+last_updated: 2026-12-05
 next_review: 2027-04-22
 tags:
   - CKM-syndrome
@@ -49,6 +49,22 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 
 ---
 
+## 2026 ESC/ERA CVD–CKD 指引：正式建議更新
+
+適用於失代償 HF 合併 CKD；下列數值與推薦分級取自 [2026 ESC/ERA Recommendation Tables 17–18](https://doi.org/10.1093/eurheartj/ehag098)，不是普世的利尿劑處方。
+
+| 族群／情境 | 建議 | Class / Level |
+|---|---|---|
+| 有 fluid overload、未使用利尿劑、未接受 KRT | 可考慮初始 IV furosemide-equivalent >40 mg | IIa B2 |
+| 慢性使用 loop、未接受 KRT | 可考慮初始 IV 劑量為原每日口服 loop 等效劑量的 2.5 倍 | IIb C |
+| 慢性使用 loop、eGFR ≥20 | 可考慮 upfront acetazolamide + 足量 IV loop | IIa B1 |
+| 未接受 KRT | 可考慮 upfront thiazide + 足量 IV loop | IIb B1 |
+| eGFR >20 | 建議於住院早期啟動 SGLT2i；實務仍須確認穩定及無禁忌 | I B1 |
+| 未接受 KRT | 應考慮於住院初期評估利尿反應 | IIa B1 |
+| 未接受 KRT、仍鬱血且利尿反應佳 | SCr 增加至多 50% 時仍建議持續去鬱血，直到達到並維持充分去鬱血 | I C |
+
+**50% 是特定情境的指引建議（Level C），不是安全保證或允許忽略 AKI 的門檻。** 需同步確認灌流、尿量、電解質與其他 AKI 病因。若進行性惡化、休克或嚴重電解質／酸鹼異常，立即重新評估。
+
 ## Sequential Nephron Blockade：實務優先序
 
 ### 1) 第一線仍是 IV loop diuretic，不要起始就 underdose
@@ -68,10 +84,10 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 **較合理的 escalation 邏輯：**
 
 1. 確認 loop 劑量是否足夠，必要時先加強 loop。
-2. 若仍反應差，再加入第二位點阻斷（sequential nephron blockade）：
+2. 若反應差可加入第二位點阻斷（sequential nephron blockade）；符合 2026 ESC/ERA 條件者也可在起始時合併，不必一律先等待 loop escalation 失敗：
    - **Acetazolamide 500 mg IV daily**
    - **Thiazide-type diuretic**（例如 HCTZ / metolazone / chlorothiazide）
-3. 病人一旦 hemodynamically stable，可考慮早期啟動 **SGLT2 inhibitor** 作為 GDMT 優化的一部分。
+3. 失代償 HF 合併 CKD 且 eGFR >20 者，新指引建議住院早期啟動 **SGLT2 inhibitor**（I B1）；需先評估臨床穩定、禁忌及 DKA 風險，作為 GDMT 優化而非替代 loop。
 
 ---
 
@@ -86,7 +102,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 - 不過要注意：
   - **沒有證明 3 個月 hard outcome 改善**
   - 後續腎臟分析顯示 treatment period 中 WRF 較多（約 40.5% vs 18.9%），但 **3 個月 creatinine 無差異**
-  - ADVOR **排除了正在使用 SGLT2i 的病人**，因此「acetazolamide + SGLT2i 一起前期使用」的外推仍有限
+  - ADVOR 排除基線 eGFR <20、SBP <90 mmHg 及正在使用 SGLT2i 的病人，因此「acetazolamide + SGLT2i 一起前期使用」的外推仍有限
 
 ### B. 何時 acetazolamide 特別合理？
 
@@ -186,7 +202,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 
 ### 實務建議
 
-- 可接受與不可接受的 Cr rise，**不建議再用固定「≤30–50%」這種單一 cutoff 硬套**
+- 2026 ESC/ERA Table 18 支持特定族群在 SCr 上升至多 50% 時仍續行去鬱血（I C）；不可將此門檻套用於所有 AKI、KRT 或穩定門診啟動藥物的情境。
 - 更好的做法是看：
   1. **decongestion 有沒有成功**
   2. **是否有 hemoconcentration / BNP 下降等支持訊號**
@@ -202,7 +218,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
    - 已在 home loop 的 ADHF 病人，起始 IV dose 依 **1–2.5× home oral equivalent** 思考，而不是習慣性低估。
 2. **前幾小時就判讀反應**
    - 以 **2h spot UNa**、早期尿量與 congestion trajectory 判斷是否需要升級。
-3. **需要第二藥時，acetazolamide 可優先考慮**
+3. **符合指引條件可考慮 upfront acetazolamide；不必一律等第二線**
    - 特別是 **HCO3⁻ ≥27 mmol/L** 或代謝性鹼中毒傾向者。
 4. **Thiazide 不是不能用，但要接受它的代價**
    - 尤其是 hypokalemia 與 creatinine rise。
@@ -243,13 +259,14 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 - ADVOR：**改善 3 日去充血、縮短住院，但未證明 3 個月硬終點改善**。
 - CLOROTIC 的 safety：**creatinine rise / impaired renal function 與 hypokalemia 風險明顯增加**。
 - DICTATE-AHF：**240 randomized（238 analyzed），primary endpoint 未達顯著**。
-- Cr↑ 沒有可接受的固定百分比 cutoff，應**以 decongestion trajectory + AKI red flags 為核心判讀**。
+- Cr↑：新指引提供特定族群至多 50% 的 I C 建議，但沒有普世安全 cutoff；仍應**以 decongestion trajectory、灌流、利尿反應 + AKI red flags 為核心判讀**。
 
 ---
 
 ## 參考來源（Authority websites / PubMed / ClinicalTrials.gov）
 
 ### Authority websites
+- [2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease, in collaboration with ERA](https://doi.org/10.1093/eurheartj/ehag098)（Sections 6.3–6.4, Recommendation Tables 17–18）
 - ACC Heart Failure Hospitalization Pathway Toolkit (includes inpatient loop dosing table and hospitalization trajectory framework): <https://www.acc.org/~/media/46BFF67D37B14272BE0970ADD6F6B705.pdf>
 - ACC Trial Summary – DOSE: <https://www.acc.org/latest-in-cardiology/clinical-trials/2011/03/04/21/32/dose>
 - ACC Trial Summary – ADVOR: <https://www.acc.org/latest-in-cardiology/clinical-trials/2022/08/26/04/07/advor>
@@ -281,6 +298,12 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 - EMPAG-HF: NCT04049045
 - DICTATE-AHF: NCT04298229
 - PUSH-AHF: NCT04606927
+
+---
+
+## 更新紀錄
+
+- **2026-12-05**：v1.2 更新 2026 ESC/ERA 去鬱血、早期合併利尿劑、SGLT2i 及 WRF 建議；補充適用族群與限制。其他內容未全面重審。
 
 ---
 
