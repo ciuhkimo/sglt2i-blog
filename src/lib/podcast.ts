@@ -158,6 +158,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: '-sSa_gC4oJw',
 		appleEpisodeId: '1000805810617',
 	},
+	'/ckm/q07-acute-cardiorenal-role/': {
+		episode: 'EP20',
+		title: '【臨床】心衰竭利尿後，肌酸酐上升要停藥嗎？',
+		firstoryStoryId: 'cmxa1wdmi0d8901xj42ko04u1',
+		youtubeId: '7kMduMNkYUU',
+		// appleEpisodeId：2026-12-05 Apple lookup 與節目頁尚未同步 EP20，待同步後補
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
