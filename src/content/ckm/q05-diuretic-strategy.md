@@ -76,7 +76,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 ### 2) 早期判讀反應：重點不是等到隔天，而是前幾小時就看
 
 - 可用 **2 小時 spot urine sodium（UNa）** 與早期尿量判讀初始 loop response。
-- 當代 acute HF decongestion literature 常把 **2h spot UNa <50–70 mmol/L** 視為反應不足訊號；PUSH-AHF 的 intensification algorithm 使用 **<70 mmol/L** 來升級治療。
+- 2026 ESC 心衰竭指引以給藥後 **2h spot UNa ≥70 mmol/L 或前 6h UO ≥100 mL/h** 作為滿意反應的實務參考；PUSH-AHF 的升級演算法採 UNa <70 mmol/L。既往文獻常用 UNa 50–70 mmol/L 作為目標範圍；應結合容量及灌流，而非孤立數值。
 - 沒有單一 universally accepted numeric cutoff 能完全定義 diuretic resistance，但「adequate loop regimen 之下，早期 natriuresis/diuresis 仍不足」就是核心概念。
 
 ### 3) 如果反應不足，先想的是「強化去充血策略」，不是先因 Cr 上升就退縮
@@ -266,6 +266,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 ## 參考來源（Authority websites / PubMed / ClinicalTrials.gov）
 
 ### Authority websites
+- [2026 ESC Guidelines for the management of heart failure](https://academic.oup.com/eurheartj/article/47/38/5346/8766302)（Management of decongestion, Figure 15）
 - [2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease, in collaboration with ERA](https://doi.org/10.1093/eurheartj/ehag098)（Sections 6.3–6.4, Recommendation Tables 17–18）
 - ACC Heart Failure Hospitalization Pathway Toolkit (includes inpatient loop dosing table and hospitalization trajectory framework): <https://www.acc.org/~/media/46BFF67D37B14272BE0970ADD6F6B705.pdf>
 - ACC Trial Summary – DOSE: <https://www.acc.org/latest-in-cardiology/clinical-trials/2011/03/04/21/32/dose>
