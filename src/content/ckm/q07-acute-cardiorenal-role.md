@@ -81,7 +81,7 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 
 重點修正：
 
-- **Spot urine Na 50–70 mmol/L** 是實務反應目標範圍；2026 ESC/ERA Figure 12 採 2h UNa <70 mmol/L 或前 6h UO <100–150 mL/h 作為反應不足的警訊，需結合容量、灌流與趨勢判讀，不是單次診斷切點。[11,28,32]
+- **Spot urine Na 50–70 mmol/L** 為既往實務反應目標範圍。2026 ESC/ERA Table 17 支持早期評估利尿反應（IIa B1）；同年 ESC 心衰竭指引以給藥後 2h UNa ≥70 mmol/L 或前 6h UO ≥100 mL/h 作為滿意反應的參考，需結合容量、灌流與趨勢判讀，不是單次診斷切點。[11,28,32,34]
 - **NGAL / KIM-1 / TIMP-2·IGFBP7** 目前可作 research / selected adjunct，**不是** acute cardiorenal ward/ICU 的 routine discriminator。[10,11]
 - **FeUrea、BUN/Cr ratio** 在 acute HF + loop diuretic 情境下的鑑別價值有限，不宜當作主要判斷依據。
 
@@ -226,7 +226,7 @@ Step 5  Selected UF / KRT evaluation
 ```
 
 ### 關於 urine sodium
-- 2026 ESC/ERA Figure 12 以 2h UNa <70 mmol/L 或前 6h UO <100–150 mL/h 作為評估反應不足的警訊；實務上需配合容量與灌流，不單憑尿鈉調藥。[11,28,32]
+- 2026 ESC 心衰竭指引以給藥後 2h UNa ≥70 mmol/L 或前 6h UO ≥100 mL/h 為滿意反應參考；2026 ESC/ERA CVD–CKD 指引支持早期評估利尿反應。實務上需配合容量與灌流，不單憑尿鈉調藥。[11,28,32,34]
 
 ---
 
@@ -421,8 +421,9 @@ KDIGO 2012 支持在以下情境 **emergent** 啟動 KRT：[3]
 30. Giangregorio F, et al. **Assessing Venous Congestion in Acute and Chronic Heart Failure**. 2025 review; outcome-driven VExUS thresholds remain unvalidated. / ClinicalTrials.gov: **NCT06714409**.
 31. Gaudry S, et al. **Intermittent or Continuous Renal-Replacement Therapy in Acute Kidney Injury（ICRAKI）**. *N Engl J Med*. 2026（2026-10-14 線上發表）. PMID: 42873070. ClinicalTrials.gov: **NCT06032884**.
 
-32. ESC/ERA. **2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease**. *Eur Heart J*. 2026. Sections 6.3–6.4, Recommendation Tables 17–18, Figure 12. DOI: [10.1093/eurheartj/ehag098](https://doi.org/10.1093/eurheartj/ehag098).
-33. Meekers E, et al. **Renal function and decongestion with acetazolamide in acute decompensated heart failure: the ADVOR trial**. *Eur Heart J*. 2023;44:3672–3682. PMID: [37623428](https://pubmed.ncbi.nlm.nih.gov/37623428/).
+32. ESC/ERA. **2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease**. *Eur Heart J*. 2026. Sections 6.3–6.4, Recommendation Tables 17–18. DOI: [10.1093/eurheartj/ehag098](https://doi.org/10.1093/eurheartj/ehag098).
+33. Meekers E, et al. **Renal function and decongestion with acetazolamide in acute decompensated heart failure: the ADVOR trial**. *Eur Heart J*. 2023. PMID: [37623428](https://pubmed.ncbi.nlm.nih.gov/37623428/).
+34. ESC. **2026 ESC Guidelines for the management of heart failure**. *Eur Heart J*. 2026;47:5346 ff. [Management of decongestion, Figure 15](https://academic.oup.com/eurheartj/article/47/38/5346/8766302).
 
 ---
 
