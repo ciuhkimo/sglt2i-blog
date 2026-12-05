@@ -2,9 +2,9 @@
 question_id: "Q06"
 title: "HF 藥物在 CKD 的使用門檻（BB、MRA、ARNI、H-ISDN、SGLT2i）"
 category: "心腎交互"
-version: "v1.3"
+version: "v1.4"
 status: ""
-last_updated: 2026-09-12
+last_updated: 2026-12-05
 next_review: 2027-04-29
 tags:
   - CKM-syndrome
@@ -35,9 +35,11 @@ CKD 3b-5 與透析患者合併 HF 時，Beta-blocker、Steroidal/Nonsteroidal MR
 
 2. **KDIGO 2024「eGFR 掉到 30 以下仍續用」的明文 practice point，是針對 ACEi/ARB，不是直接替 ARNI 背書。**
    所以 ARNI 在 eGFR <30 的思路應寫成：**可以個別化續用，但這是 label-based dose reduction + limited evidence + close monitoring 的策略，不要誤寫成 KDIGO 已明文支持。**
+   **2026 更新**：[2026 ESC/ERA CVD–CKD 指引 Recommendation Table 18](https://doi.org/10.1093/eurheartj/ehag098) 已新增：慢性 HF 合併 CKD、eGFR 降至 <30 時，**應考慮續用 ARNI 以避免 HF 惡化（IIa C）**；附註條件為**整體 eGFR 下降 <50% 且無 K⁺ >5.5 mmol/L**。這是歐洲指引的 Level C（專家共識）建議，不改變「KDIGO 2024 未明文涵蓋 ARNI」的事實。
 
 3. **SGLT2i 的 guideline floor 與 product label floor 要分開寫。**
    - **KDIGO 2024**：成人 CKD 合併 HF，**eGFR ≥20** 可用；一旦起始，**eGFR <20 仍可續用**，直到不耐受或開始 KRT。
+   - **2026 ESC/ERA Table 18**：慢性 HF 合併 CKD、eGFR 降至 <20 時，**應考慮續用 SGLT2i（IIa C）**；同樣附註整體 eGFR 下降 <50% 且無 K⁺ >5.5 mmol/L。
    - **Dapagliflozin（FDA label）**：一般不建議在 **eGFR <25** 新起始；若治療中掉到 <25，可續用 10 mg。
    - **Empagliflozin（FDA label）**：HF/CKD 的美國標示重點是 **10 mg daily**，並沒有像 dapagliflozin 那樣在 HF/CKD indication 直接寫一條「<25 不建議新起始」；它明確寫的是 **glycemic-control limitation 在 eGFR <30**。
 
@@ -112,6 +114,7 @@ CKD 3b-5 會放大臨床上對以下問題的焦慮：
 ### 改成
 **KDIGO 2024 明文支持的是 ACEi/ARB 在 eGFR <30 仍可續用；ARNI 沒有同等級的明文 practice point。**
 ARNI 在低 eGFR 的續用屬於 **label-based dose adjustment + close monitoring + individualized judgment**。
+2026 ESC/ERA Table 18 已將 eGFR <30 時續用 ARNI 列為 **IIa C**（附註：整體 eGFR 下降 <50%、無 K⁺ >5.5）；引用時請寫明是 ESC/ERA、Level C，不要寫成 KDIGO。
 
 ---
 
@@ -209,6 +212,7 @@ DIALIZE-Outcomes 沒有證明 SZC 在 maintenance hemodialysis 能改善 arrhyth
   - 看 BP、K⁺、volume status、creatinine trend
   - 這是合理的實務策略
   - **但不要誤寫成 KDIGO 2024 已明文 endorse ARNI 續用**
+  - 2026 ESC/ERA Table 18：eGFR <30 時應考慮續用 ARNI（IIa C），前提是**整體 eGFR 下降 <50% 且無 K⁺ >5.5 mmol/L**；超過這些條件就要重新評估劑量或是否續用
 
 #### 在透析怎麼寫
 - RCT 證據仍缺
@@ -426,7 +430,7 @@ DIALIZE-Outcomes 沒有證明 SZC 在 maintenance hemodialysis 能改善 arrhyth
 ## 不建議這樣做
 
 1. **把 trial exclusion line 直接當 bedside stop line**
-2. **把 KDIGO 2024 ACEi/ARB 的續用條文直接套到 ARNI**
+2. **把 KDIGO 2024 ACEi/ARB 的續用條文直接套到 ARNI**（ARNI 的明文依據是 2026 ESC/ERA Table 18 IIa C，且有 eGFR 下降 <50%、K⁺ ≤5.5 的附註條件）
 3. **把 guideline floor（SGLT2i eGFR ≥20）誤寫成所有 product label 的一致規定**
 4. **在 HFrEF 把 finerenone 直接寫成 steroidal MRA 的同位替代**
 5. **在 maintenance dialysis routine 新起始 spironolactone 期待 hard outcome benefit**
@@ -489,7 +493,7 @@ DIALIZE-Outcomes 沒有證明 SZC 在 maintenance hemodialysis 能改善 arrhyth
 > 在 CKD 合併 HF 的用藥判讀上，應分清楚 trial gate、current label 與 guideline flexibility。
 > 對 HFrEF 而言，beta-blocker、ARNI/ACEi/ARB、steroidal MRA、SGLT2i 仍是主軸；steroidal MRA 的新起始門檻仍以 eGFR >30 且 K⁺ <5.0 為準。
 > Finerenone 已於 2025 年獲 FDA 核准用於 HF with LVEF ≥40%，因此不能再只視為 DKD 藥物；但它目前不應被寫成 HFrEF 標準 steroidal MRA 的替代品。
-> KDIGO 2024 對「eGFR 掉到 30 以下仍續用」的明文 practice point 是指 ACEi/ARB，而非直接針對 ARNI。
+> KDIGO 2024 對「eGFR 掉到 30 以下仍續用」的明文 practice point 是指 ACEi/ARB，而非直接針對 ARNI；2026 ESC/ERA 指引則對 eGFR <30 續用 ARNI、eGFR <20 續用 SGLT2i 各給 IIa C，前提為整體 eGFR 下降 <50% 且無 K⁺ >5.5 mmol/L。
 > SGLT2i 的 guideline floor 與產品標示下限應分開描述：KDIGO 2024 以 eGFR ≥20 為 CKD+HF 實務起點，但 dapagliflozin 與 empagliflozin 的 label 細節並不完全相同。
 > 對 maintenance dialysis，routine 新起始 steroidal MRA 期待 cardiovascular hard outcome benefit，目前並無大型隨機試驗支持。
 
@@ -508,6 +512,8 @@ DIALIZE-Outcomes 沒有證明 SZC 在 maintenance hemodialysis 能改善 arrhyth
   https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204629s063lbl.pdf
 - KDIGO 2024 CKD Guideline:
   https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf
+- 2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease (ESC/ERA), Section 6.4.1, Recommendation Table 18:
+  https://doi.org/10.1093/eurheartj/ehag098
 - 2022 AHA/ACC/HFSA HF Guideline:
   https://professional.heart.org/en/science-news/-/media/832EA0F4E73948848612F228F7FA2D35.ashx
 
@@ -540,6 +546,10 @@ DIALIZE-Outcomes 沒有證明 SZC 在 maintenance hemodialysis 能改善 arrhyth
   https://clinicaltrials.gov/study/NCT04847232
 
 ---
+
+## 更新紀錄
+
+- **2026-12-05**：v1.4 依 2026 ESC/ERA CVD–CKD 指引 Recommendation Table 18，補充慢性 HF 合併 CKD 在 eGFR 下降時續用 ARNI（eGFR <30）與 SGLT2i（eGFR <20）的 IIa C 建議及其附註條件。其他內容未全面重審。
 
 ---
 
