@@ -2,9 +2,9 @@
 question_id: "Q12"
 title: "eGFR <20 的 CKM 藥物策略（Advanced CKD）"
 category: "整合藥物策略"
-version: "v1.2"
+version: "v1.3"
 status: ""
-last_updated: 2026-09-12
+last_updated: 2026-12-05
 next_review: 2027-04-22
 tags:
   - CKM-syndrome
@@ -18,7 +18,7 @@ tags:
   - ACHIEVE
   - RENAL-LIFECYCLE
 description: "eGFR 接近或低於 20 時，哪些 CKM 藥物應續用、哪些不該 reflex 停藥、哪些不宜新起始？SGLT2i、finerenone、GLP-1 RA 在 advanced CKD 的分層使用策略。"
-quick_answer: "1. RASi 不應因 eGFR 掉到 <20 或 <30 就自動停。 STOP-ACEi 並未顯示停藥可改善 3 年 eGFR；次分析甚至提示停藥組 kidney failure / KRT 風險較高。[1,2] KDIGO 2024 也明確寫到：eGFR 降到 <30 不是停 ACEi/ARB 的理由；真正考慮減停藥的是 symptomatic hypotension、無法控制的高血鉀，或為減"
+quick_answer: "1. RASi 不應因 eGFR 掉到 <20 或 <30 就自動停。 STOP-ACEi 並未顯示停藥可改善 3 年 eGFR；停藥組 kidney failure / KRT 比例數值較高（62% vs 56%，HR 1.28，95% CI 0.99–1.65），未達統計顯著；ACEi 次群方向相同，但試驗檢定力不足以比較 ACEi 與 ARB。[1,2] KDIGO 2024 也明確寫到：eGFR 降到 <30 不是停 ACEi/ARB 的理由；真正考慮減停藥的是 symptomatic hypotension、無法控制的高血鉀，或為減"
 seo_title: "Q12 eGFR <20 的 CKM 藥物策略（Advanced CKD） | CKM Syndrome 腎臟科臨床決策"
 ---
 
@@ -27,7 +27,7 @@ seo_title: "Q12 eGFR <20 的 CKM 藥物策略（Advanced CKD） | CKM Syndrome �
 當 eGFR 接近或低於 20 mL/min/1.73m² 時，哪些 CKM 藥物應續用、哪些不應 reflex 停藥、哪些不宜新起始、哪些只適合研究場景？
 ## 先講結論
 
-1. **RASi 不應因 eGFR 掉到 <20 或 <30 就自動停。** STOP-ACEi 並未顯示停藥可改善 3 年 eGFR；次分析甚至提示停藥組 kidney failure / KRT 風險較高。[1,2] KDIGO 2024 也明確寫到：eGFR 降到 <30 不是停 ACEi/ARB 的理由；真正考慮減停藥的是 symptomatic hypotension、無法控制的高血鉀，或為減輕 kidney failure 的 uremic symptoms（eGFR <15）。[3]
+1. **RASi 不應因 eGFR 掉到 <20 或 <30 就自動停。** STOP-ACEi 並未顯示停藥可改善 3 年 eGFR；停藥組 kidney failure / KRT 比例數值較高（62% vs 56%，HR 1.28，95% CI 0.99–1.65），未達統計顯著；ACEi 次群方向相同，但試驗檢定力不足以比較 ACEi 與 ARB。[1,2] KDIGO 2024 也明確寫到：eGFR 降到 <30 不是停 ACEi/ARB 的理由；真正考慮減停藥的是 symptomatic hypotension、無法控制的高血鉀，或為減輕 kidney failure 的 uremic symptoms（eGFR <15）。[3]
 
 2. **SGLT2i 要分「起始門檻」與「跌破 20 後續用」。** KDIGO 2024 支持在 **eGFR ≥20** 時依適應症起始；若已起始，**即使跌破 20**，也可持續到 **不耐受或開始 KRT**。這不等於支持在 **eGFR <20 de novo initiation**。[3]
 
@@ -72,8 +72,8 @@ Advanced CKD 的用藥邏輯，近年已從「到了低 eGFR 就一直撤藥」�
 
 | 證據 | 重點 |
 |---|---|
-| **STOP-ACEi（NEJM 2022）** | 411 位 advanced CKD（stage 4–5）接受停用 vs 繼續 ACEi/ARB；**3 年 eGFR 無顯著改善**，停藥沒有達成「保腎」目的。[1] |
-| **STOP-ACEi 次分析（Kidney Int 2023）** | 停藥組 kidney failure / KRT 發生率 **65% vs 54%**，HR **1.52 (95% CI 1.07–2.16)**；至少提示「停藥可能有害」，而不是無害替代方案。[2] |
+| **STOP-ACEi（NEJM 2022）** | 411 位 advanced CKD（stage 4–5）接受停用 vs 繼續 ACEi/ARB；**3 年 eGFR 無顯著改善**，停藥沒有達成「保腎」目的。kidney failure / KRT：停藥 62% vs 續用 56%，HR 1.28（95% CI 0.99–1.65），未達統計顯著。[1] |
+| **STOP-ACEi 次群分析（Kidney Int 2024）** | 依基線用藥分組。**ACEi 次群**：停藥 vs 續用 kidney failure / KRT **65% vs 54%**，HR **1.52 (95% CI 1.07–2.16)**；**ARB 次群**：兩組皆約 60%，HR **1.23 (95% CI 0.83–1.81)**。作者明言試驗的設計與檢定力不足以比較兩類藥物。合理解讀是「停藥不是無害的替代方案」，不能解讀為「停 ACEi 有害、停 ARB 無妨」。[2] |
 | **KDIGO 2024** | 高血鉀往往應先用降鉀與配套管理，而不是先停 RASi；除非 **Cr 在起始/加量後 4 週內上升 >30%**、**symptomatic hypotension**、**醫療處理後仍無法控制的 hyperkalemia**，或為減少 kidney failure 的 uremic symptoms（**eGFR <15**）時才考慮減量/停藥。[3] |
 
 **修正版臨床語句：**
@@ -310,7 +310,7 @@ KRT 準備同步進行：
 ## References
 
 1. Bhandari S, et al. *Renin–Angiotensin System Inhibition in Advanced Chronic Kidney Disease.* **N Engl J Med.** 2022. PMID: 36326117.
-2. Bhandari S, et al. *Evaluation of the stopping angiotensin converting enzyme inhibitor compared to angiotensin receptor blocker trial in advanced and progressive chronic kidney disease.* **Kidney Int.** 2023. PMID: 37783444.
+2. Bhandari S, et al. *Evaluation of the stopping angiotensin converting enzyme inhibitor compared to angiotensin receptor blocker trial in advanced and progressive chronic kidney disease.* **Kidney Int.** 2024;105(1):200-208. PMID: 37783444.
 3. KDIGO. *Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD.* **Kidney Int.** 2024;105:684-701.
 4. Cherney DZI, et al. *EMPA-KIDNEY: expanding the range of kidney protection by SGLT2 inhibitors.* **Clin Kidney J.** 2023;16(8):1187-1198. （文中提及 254 位參與者 eGFR 15–20）
 5. SGLT2 inhibitor Meta-Analysis Cardio-Renal Trialists’ Consortium. *Impact of diabetes on the effects of sodium glucose co-transporter-2 inhibitors on kidney outcomes.* **Lancet.** 2022.

@@ -144,6 +144,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'HD29wfrGfk8',
 		appleEpisodeId: '1000805681570', // 2026-12-04 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
 	},
+	'/ckm/q12-low-egfr-ckm-strategy/': {
+		episode: 'EP18',
+		title: '【臨床】eGFR 低於 30，要停 ACEi／ARB 嗎？',
+		firstoryStoryId: 'cmx9pregm00vl01ue5g24anya',
+		youtubeId: 'macIsKdXOPQ',
+		appleEpisodeId: '1000805798399',
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
