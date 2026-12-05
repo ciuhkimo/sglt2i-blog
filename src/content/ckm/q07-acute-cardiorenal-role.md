@@ -2,9 +2,9 @@
 question_id: "Q07"
 title: "急性心腎症候群的腎臟科角色（Ward / ICU / 門診 decompensation）"
 category: "心腎交互"
-version: "v1.3"
+version: "v1.4"
 status: ""
-last_updated: 2026-10-16
+last_updated: 2026-12-05
 next_review: 2027-04-30
 tags:
   - CKM-syndrome
@@ -27,7 +27,7 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 第一型 CRS（acute HF → AKI）患者中，腎臟科何時該介入？如何鑑別「去充血中的功能性 creatinine rise」與 true AKI？Aggressive decongestion 的 renal safety 邊界在哪？Ultrafiltration / KRT 的啟動時機？住院期間 RAASi / ARNI / MRA / SGLT2i 的續用規則？
 
 以下把「**正式 guideline / RCT 支持**」與「**實務門檻 / 專家共識**」明確分開，並標出幾個容易過度延伸、需謹慎解讀的點：
-1. ESC 2023 **有討論 ADVOR 與 EMPULSE**，但**沒有**給 acetazolamide 一個獨立的 acute-HF Class IIa 建議，也**不是**把住院期 acute-HF SGLT2i initiation 寫成一條獨立的 acute-HF Class I recommendation。
+1. 歷史上 ESC 2023 focused update 尚未對 acetazolamide 提出獨立推薦；**2026 ESC HF 指引已取代 2021 年版及 2023 focused update**，對曾接受 loop diuretic 且有 fluid overload 的病人，應考慮短期 IV acetazolamide 或口服 HCTZ（IIa B1）。[34] 此外，**2026 ESC/ERA CVD–CKD 指引已新增正式建議**（Tables 17–18）：符合條件的失代償 HF 合併 CKD 患者，可考慮 upfront acetazolamide（IIa B1）、建議住院早期啟動 SGLT2i（eGFR >20；I B1），以及在仍有鬱血、利尿反應良好、未接受 KRT 時，即使 creatinine 上升至多 50%，仍建議持續去充血（I C）。這不是所有 AKI 的安全門檻。[32]
 2. DICTATE-AHF 支持 **early dapagliflozin 的安全性與 GDMT optimization feasibility**，但**主要 hierarchical clinical endpoint 未達統計顯著**。
 3. KDIGO 2012 對 KRT 啟動採 **life-threatening indication + broader clinical context** 架構，**沒有**給一組普世固定的 K / pH cutoffs。
 4. 「early nephrology consultation 有益」目前主要來自 **ICU-AKI observational data**，屬**間接支持**，不是 AHF-specific RCT。
@@ -73,7 +73,7 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 | 維度 | 較支持「去充血中的功能性 creatinine rise」 | 較支持 true AKI / 需重新評估 |
 |------|------------------------------------------|------------------------------|
 | **Congestion trajectory** | edema / JVP / dyspnea 改善；weight 下降；NT-proBNP 往下 | persistent congestion；呼吸 / edema 改善不明顯 |
-| **Diuretic response** | 早期 spot urine Na >50–70 mmol/L、或 UO >100–150 mL/h 可作「反應不錯」的**支持性訊號** | poor natriuretic response / oliguria |
+| **Diuretic response** | 早期 spot urine Na 與 UO 達合理反應目標（依量測時點與臨床狀況）可作**支持性訊號** | poor natriuretic response / oliguria |
 | **Hemoconcentration** | Hct / Hb / albumin 上升可支持有效去充血 | 完全沒有 hemoconcentration，且仍很腫 |
 | **Urinary clue** | bland sediment，沒有新血尿 / heavy proteinuria | active sediment、新蛋白尿、疑 GN / ATN / obstruction |
 | **Hemodynamics / exposure** | 無 shock、無 sepsis、無 contrast / new nephrotoxin | shock、sepsis、contrast、NSAID、RAASi + hypotension、obstruction |
@@ -81,7 +81,7 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 
 重點修正：
 
-- **Spot urine Na 50–70 mmol/L** 是 **expert consensus / pragmatic response target**，不是絕對切點。[11,28]
+- **Spot urine Na 50–70 mmol/L** 為既往實務反應目標範圍。2026 ESC/ERA Table 17 支持早期評估利尿反應（IIa B1）；同年 ESC 心衰竭指引以給藥後 2h UNa ≥70 mmol/L 或前 6h UO ≥100 mL/h 作為滿意反應的參考，需結合容量、灌流與趨勢判讀，不是單次診斷切點。[11,28,32,34]
 - **NGAL / KIM-1 / TIMP-2·IGFBP7** 目前可作 research / selected adjunct，**不是** acute cardiorenal ward/ICU 的 routine discriminator。[10,11]
 - **FeUrea、BUN/Cr ratio** 在 acute HF + loop diuretic 情境下的鑑別價值有限，不宜當作主要判斷依據。
 
@@ -91,7 +91,7 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 
 | 情境 | 主要機轉 | 典型場景 | 管理原則 | 對應證據 |
 |---|---|---|---|---|
-| **A. 急性去充血中的 functional Cr rise**（本題重點） | filling pressure 下降 → renal perfusion pressure 改善過程中的 transient rise | acute HF 住院、aggressive diuresis 期間 | 持續去充血、不停藥、看 congestion trajectory | DOSE / ROSE-AHF / ADVOR / CLOROTIC |
+| **A. 急性去充血中的 functional Cr rise**（本題重點） | 腎靜脈鬱血與去充血期間血流動力、過濾動力改變，可能造成 transient rise | acute HF 住院、aggressive diuresis 期間 | 依鬱血、利尿反應、灌流及 AKI 警訊判斷是否續行 | DOSE / ROSE-AHF / ADVOR / CLOROTIC |
 | **B. 啟動藥物期 hemodynamic dip**（不是急性 WRF）| 啟動 RASi / SGLT2i / finerenone / GLP-1 RA 後的 glomerular hypertension 緩解 | 門診穩定病人加 first-line CKM 藥物時 | <30% 不停藥、4 週後複查 | Cherney/Alicic/Bonaca 2026 *Mayo Clin Proc*（PMID 42017862）|
 
 **為什麼要分開**：
@@ -109,12 +109,14 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 |------|------|---|------|----------|---------|
 | **DOSE**[8] | 2011 | 308 | 高 vs 低 intensification；bolus vs infusion | co-primary endpoints 無明顯差異；**higher-dose** 有較多 fluid/weight loss 與部分 secondary symptom benefit，但 creatinine 有短暫上升 | 不要因 creatinine 小幅上升就把高劑量 loop 當成「錯誤治療」 |
 | **ROSE-AHF**[9] | 2013 | 360 | low-dose dopamine / low-dose nesiritide | **皆未改善** decongestion 或 renal endpoints | 「renal-dose dopamine」不應 routine 使用 |
-| **ADVOR**[12] | 2022 | 519 | acetazolamide 500 mg IV daily + standardized loop | 成功去充血 **42.2% vs 30.5%**（RR 1.46）；住院天數縮短約 1 天；死亡 / HF rehospitalization 無差 | 目前最強的 add-on RCT support；但 ESC 2023 是**討論其結果**，不是給 acetazolamide 一條獨立 Class IIa 推薦 |
+| **ADVOR**[12] | 2022 | 519 | acetazolamide 500 mg IV daily + standardized loop | 成功去充血 **42.2% vs 30.5%**（RR 1.46）；住院天數縮短約 1 天；死亡 / HF rehospitalization 無差 | 支持短期去充血；2026 ESC/ERA 已對符合條件者新增 upfront acetazolamide（IIa B1），非所有 ADHF 病人適用。[32] |
 | **CLOROTIC**[13] | 2023 | 230 | HCTZ 25–100 mg/day（依 eGFR）+ IV furosemide | 體重下降 / diuretic response 較佳；但 **creatinine rise 與 hypokalemia 較多**；hard outcome 無明顯差異 | thiazide add-on 可以用，但監測 K / Cr 的成本比 acetazolamide 更高 |
 | **DICTATE-AHF**[14] | 2024 | 240 | dapagliflozin 住院早期加入 | **安全**；可幫助 GDMT optimization；主要 hierarchical clinical endpoint **未達統計顯著** | 支持「早期可做、通常安全」，不等於證明「超早期一定改善短期硬結局」 |
 | **EMPULSE**[15] | 2022 | 530 | empagliflozin 於 stabilized acute HF 住院期啟動 | clinical benefit win ratio **1.36**（1.09–1.68）；整體耐受性良好 | 支持**穩定後住院期啟動 SGLT2i**；不是 shock / ongoing instability 時就啟動 |
 | **PIONEER-HF**[16] | 2019 | 881 | in-hospital sacubitril/valsartan vs enalapril | NT-proBNP 降幅較大；**WRF / hyperkalemia / symptomatic hypotension 無顯著增加**；exploratory clinical outcomes 較佳 | 支持 hemodynamically stable 後住院期起始 ARNI |
 | **ATHENA-HF**[17] | 2017 | 360 | spironolactone 100 mg vs usual care | **未改善** NT-proBNP 或 decongestion endpoints | 不建議把高劑量 MRA 當作 routine decongestion tool |
+
+**ADVOR 腎功能預先指定分析（2023）**：519 人的母試驗中，治療期間 WRF（SCr 上升 ≥0.3 mg/dL）在 acetazolamide 組較多（40.5% vs 18.9%），三個月 SCr 無顯著組間差異。ADVOR 排除基線 eGFR <20、SBP <90 mmHg 與使用 SGLT2i 者；不能據此認定個別患者的 WRF 必然無害，也未證實死亡或 HF 再住院改善。[12,33]
 
 ### 4) Landmark trials — Ultrafiltration
 
@@ -139,14 +141,14 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 
 | 議題 | 目前較準確的寫法 |
 |------|------------------|
-| **住院去充血時 creatinine 上升** | AHA/ACC/HFSA 2022 明確寫到：住院 HF 若只是**mild decrease in renal function** 或 **asymptomatic BP reduction**，**diuresis 與 GDMT 不應 routinely 被停掉**。[2] |
-| **pre-discharge / post-discharge intensification** | ESC 2023 acute HF 的 **Class I B** 其實是：**在出院前與前 6 週快速啟動 / up-titrate evidence-based therapy，並密切追蹤**（主要根據 STRONG-HF），不是 acetazolamide-specific recommendation。[1] |
-| **Acetazolamide / HCTZ add-on** | ESC 2023 有**總結 ADVOR / CLOROTIC**，但沒有替 acetazolamide 或 HCTZ 各自新增一條獨立的 acute-HF recommendation；AHA 2022 則寫「**diuresis 不足時可加強 IV loop 或加第二個利尿劑**」(2a, B-NR)。[1,2] |
+| **住院去充血時 creatinine 上升** | AHA/ACC/HFSA 2022：輕微腎功能下降或無症狀血壓下降不應例行停用 diuresis 與 GDMT。[2] 2026 ESC/ERA Table 18：失代償 HF 合併 CKD（未接受 KRT）、仍有鬱血且利尿反應佳，即使 SCr 上升至多 50%，仍建議持續去充血（I C）。須監測並排除其他 AKI 病因；不能視為普世安全界線。[32] |
+| **pre-discharge / post-discharge intensification** | 2023 年版 ESC focused update 的歷史性 **Class I B** 建議是：**在出院前與前 6 週快速啟動 / up-titrate evidence-based therapy，並密切追蹤**（主要根據 STRONG-HF），不是 acetazolamide-specific recommendation。[1] 本列僅述 2023 年版，未核對其在 2026 ESC HF 指引中的推薦等級。 |
+| **Acetazolamide / HCTZ add-on** | ESC 2023 未有獨立推薦（歷史背景）；2026 ESC HF 指引對曾使用 loop 且有 fluid overload 者，應考慮短期 IV acetazolamide 或口服 HCTZ（IIa B1）。2026 ESC/ERA Table 17 針對合併 CKD 的族群則明列：慢性使用 loop、eGFR ≥20 的失代償 HF 合併 CKD，可考慮 upfront acetazolamide + 足量 IV loop（IIa B1）；未接受 KRT 者可考慮 upfront thiazide + 足量 IV loop（IIb B1）。須個別化用藥與監測。[1,2,32,34] |
 | **UF** | 目前 major guideline 並沒有給出「routine early UF」的強推薦；臨床上仍應先完成 optimized pharmacologic decongestion，再評估 UF。[1,2,19,20] |
 | **KRT 啟動** | KDIGO 2012：當出現 **life-threatening fluid / electrolyte / acid-base derangements** 時應 emergent KRT，並且**不要靠單一 BUN / Cr threshold** 決定。[3] |
 | **KRT modality** | KDIGO 2012：hemodynamically unstable 時，**CRRT 優於 standard intermittent RRT**（2B）；CRRT 抗凝建議 **regional citrate > heparin**（若無 citrate contraindication）。[3] |
 | **MRA** | AHA 2022 對 HFrEF：MRA initiation 需 **eGFR >30** 且 **K <5.0**；若 K 無法維持 <5.5，應停用。[2] |
-| **住院期 SGLT2i** | acute-HF 的支持主要來自 EMPULSE / DICTATE-AHF：**穩定後可考慮啟動**。不要把 chronic HF / CKD 的 SGLT2 Class I recommendation 誤寫成 acute-HF inpatient mandate。[1,14,15] |
+| **住院期 SGLT2i** | 2026 ESC/ERA Table 17：失代償 HF 合併 CKD、eGFR >20，建議於住院早期啟動 SGLT2i（I B1）；實務仍應確認灌流與臨床穩定、排除禁忌及 DKA 風險，非休克期立即啟動。EMPULSE / DICTATE-AHF 是部分支持證據。[14,15,32] |
 
 ---
 
@@ -175,8 +177,8 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 - urine sediment 不支持 intrinsic AKI
 
 做法：
-- **不要 reflex 停利尿**
-- 保留去充血目標
+- **若仍有鬱血且利尿反應佳，且未接受 KRT，不因孤立的 SCr 上升而 reflex 停利尿**；Table 18 支持特定 CKD 族群 SCr 增幅至多 50% 時續行（I C）。灌流不穩、進行性 AKI 或嚴重電解質／酸鹼異常應立即重評估；已達 euvolemia 則調整利尿需求。[32]
+- 保留去充血目標；50% 非目標或免除 AKI 評估的安全線
 - 24h 內密切追蹤 Cr / K / bicarbonate / UO / BP
 - 若需要，加做 spot urine Na、hemoconcentration markers、POCUS congestion reassessment
 
@@ -200,7 +202,7 @@ seo_title: "Q07 急性心腎症候群的腎臟科角色（Ward / ICU / 門診 de
 
 ## 2) Diuretic escalation：evidence-informed pragmatic ladder
 
-> 這不是某一條 guideline 原文，而是把 AHA 2022 的「加強 loop 或加第二利尿劑」與 ADVOR / CLOROTIC 的 RCT 實際證據整合成可操作版本。[1,2,12,13]
+> 以下為 evidence-informed 實務階梯，不是指引要求的固定順序。2026 ESC/ERA Table 17 已支持符合條件者早期合併 acetazolamide（IIa B1）或 thiazide（IIb B1）；因此不必一律等待 loop escalation 失敗才考慮合併。初始 IV loop：未使用利尿劑、有 fluid overload 且未接受 KRT 的 DHF + CKD 可考慮 >40 mg furosemide-equivalent（IIa B2）；慢性使用 loop 且未接受 KRT 者可考慮原每日口服 loop 等效劑量的 2.5 倍（IIb C）。[1,2,12,13,32]
 
 ```text
 Step 1  Prompt IV loop diuretic
@@ -213,7 +215,7 @@ Step 2  Intensify IV loop regimen
         └─ 更高劑量 / 更密集給藥；bolus vs infusion 可依場域，但 DOSE 不支持把 infusion 視為必然 superior
                  ↓ 仍不足
 Step 3  Add acetazolamide 500 mg IV daily（通常最多 3 天）
-        └─ ADVOR 支持度最好；若合併 metabolic alkalosis 特別合理
+        └─ eGFR ≥20、原已使用 loop 者可考慮 upfront；檢查酸鹼、電解質、灌流及禁忌；ADVOR 未涵蓋合用 SGLT2i 者
                  ↓ 仍不足或不適用
 Step 4  Add thiazide-type strategy
         └─ 例如 HCTZ 25–100 mg/day（依 eGFR；CLOROTIC）
@@ -224,8 +226,7 @@ Step 5  Selected UF / KRT evaluation
 ```
 
 ### 關於 urine sodium
-- 可把 **spot urine Na >50–70 mmol/L** 視為「早期反應不錯」的**支持性目標**
-- 但請記得：這是 **expert consensus / response framework**，不是 binary truth machine。[11,28]
+- 2026 ESC 心衰竭指引以給藥後 2h UNa ≥70 mmol/L 或前 6h UO ≥100 mL/h 為滿意反應參考；2026 ESC/ERA CVD–CKD 指引支持早期評估利尿反應。2026 ESC HF 指引對尿鈉導引利尿治療的推薦為 IIb B1，尚未證實降低死亡或心衰竭再住院。實務上需配合容量與灌流，不單憑尿鈉調藥。[11,28,32,34]
 
 ---
 
@@ -263,7 +264,7 @@ KDIGO 2012 支持在以下情境 **emergent** 啟動 KRT：[3]
 |------|----------------------|---------------------|
 | **ARNI / ACEi / ARB** | 已達 hemodynamic stability；無 shock；無 rapidly progressive AKI；**mild creatinine rise 本身不是自動停藥理由** | symptomatic hypotension、vasopressor 需求、progressive AKI / oliguria、persistent severe hyperkalemia |
 | **MRA** | 若要起始：依 AHA 2022，**eGFR >30 且 K <5.0**[2]；若已在用且 K 可控，可考慮續用 | K 無法維持 <5.5、progressive oliguric AKI、明顯 hemodynamic collapse |
-| **SGLT2i** | 可在**穩定後住院期**起始；EMPULSE 的 practical gate 可參考：SBP ≥100、近 6 h 無 vasodilator、近 24 h 無 inotrope、近 6 h 無加大 IV diuretic；eGFR ≥20、非 dialysis、無 T1DM / DKA history[15] | shock、severe dehydration、ongoing ketosis / DKA risk、dialysis、T1DM、未穩定 acute illness |
+| **SGLT2i** | 2026 ESC/ERA Table 17：DHF + CKD 且 eGFR >20，建議住院早期啟動（I B1）；仍須確認臨床穩定。EMPULSE 的 practical gate 可參考：SBP ≥100、近 6 h 無 vasodilator、近 24 h 無 inotrope、近 6 h 無加大 IV diuretic；eGFR ≥20（EMPULSE 實務參考，與 2026 Table 17 的 >20 不同）、非 dialysis、無 T1DM / DKA history[15,32] | shock、severe dehydration、ongoing ketosis / DKA risk、dialysis、T1DM、未穩定 acute illness |
 | **Finerenone** | chronic HF / CKD 場景有角色；**acute decompensation routine initiation 缺乏直接證據** | 不建議當作 acute decongestion 或住院急性期常規起始藥 |
 
 ### 這裡最重要的原則
@@ -352,7 +353,7 @@ KDIGO 2012 支持在以下情境 **emergent** 啟動 KRT：[3]
 
 | 情境 | 較合理處理 |
 |------|------------|
-| **Cr ↑，但 congestion 明顯改善、hemodynamics 穩** | 先視為 functional/hemodynamic creatinine rise，**繼續去充血 + 密切監測** |
+| **Cr ↑，仍有鬱血，但 congestion 改善、利尿反應佳且 hemodynamics 穩** | 排查其他 AKI 病因，考慮功能性變化；符合 Table 18 條件者持續去充血並密切監測，達 euvolemia 後重設劑量。[32] |
 | **Cr ↑ + persistent congestion + poor diuretic response** | 不要停在「停利尿」；改做 **升級去充血 + 早期 nephrology/HF 協作** |
 | **K 5.5 左右、但病人仍 congested** | 先處理 MRA、飲食、其他升鉀因子；不要 reflex 停掉所有 RAAS-pathway drugs |
 | **K 明顯升高且伴 ECG changes / refractory** | 先做急救處置，再評估 KRT |
@@ -373,7 +374,7 @@ KDIGO 2012 支持在以下情境 **emergent** 啟動 KRT：[3]
 ### 中度不確定
 - **VExUS-guided decongestion thresholds**：有觀察性支持，缺 outcome-driven RCT
 - **Tubular biomarkers 在 cardiorenal bedside 的 routine role**：目前仍太不穩定
-- **「可接受 creatinine rise」的精確 cutoffs**：目前沒有單一普世 bedside 數字；一定要結合 congestion/hemodynamics 來看
+- **「可接受 creatinine rise」的精確 cutoffs**：2026 ESC/ERA Table 18 提供特定情境下至多 50% 的 I C 建議，並非普世 bedside 數字；超過 50%、絕對 SCr 很高或持續惡化均需警覺，結合灌流、利尿反應與其他 AKI 線索。[32]
 
 ### 待追蹤
 - **KDIGO 2026 AKI/AKD Guideline 正式版**（目前仍是 public review draft）[4]
@@ -420,10 +421,15 @@ KDIGO 2012 支持在以下情境 **emergent** 啟動 KRT：[3]
 30. Giangregorio F, et al. **Assessing Venous Congestion in Acute and Chronic Heart Failure**. 2025 review; outcome-driven VExUS thresholds remain unvalidated. / ClinicalTrials.gov: **NCT06714409**.
 31. Gaudry S, et al. **Intermittent or Continuous Renal-Replacement Therapy in Acute Kidney Injury（ICRAKI）**. *N Engl J Med*. 2026（2026-10-14 線上發表）. PMID: 42873070. ClinicalTrials.gov: **NCT06032884**.
 
+32. ESC/ERA. **2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease**. *Eur Heart J*. 2026. Sections 6.3–6.4, Recommendation Tables 17–18. DOI: [10.1093/eurheartj/ehag098](https://doi.org/10.1093/eurheartj/ehag098).
+33. Meekers E, et al. **Renal function and decongestion with acetazolamide in acute decompensated heart failure: the ADVOR trial**. *Eur Heart J*. 2023. PMID: [37623428](https://pubmed.ncbi.nlm.nih.gov/37623428/).
+34. ESC. **2026 ESC Guidelines for the management of heart failure**. *Eur Heart J*. 2026;47(38):5346–5457. Section 7.5.3, Figure 15. DOI: [10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100).
+
 ---
 
 ## 更新紀錄
 
+- **2026-12-05**：v1.4 依 2026 ESC/ERA Tables 17–18 更新住院去充血、早期合併利尿劑、SGLT2i 啟動與 WRF 判讀；新增 ADVOR 腎功能分析；依 Jarvis 交叉審稿補充 2026 ESC HF 的合併利尿與尿鈉導引推薦，明確標示 2023 版為歷史背景。其餘 KRT、GDMT 門檻及其他主題未全面重審。
 - **2026-10-16**：KRT modality 選擇補 ICRAKI 試驗（NEJM 2026）的結果與限制，參考來源加 [31]；其餘內容未重審。
 
 ---

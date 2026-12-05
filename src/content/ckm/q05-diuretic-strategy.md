@@ -2,9 +2,9 @@
 question_id: "Q05"
 title: "Cardiorenal 利尿策略"
 category: "心腎交互"
-version: "v1.1"
+version: "v1.2"
 status: ""
-last_updated: 2026-04-22
+last_updated: 2026-12-05
 next_review: 2027-04-22
 tags:
   - CKM-syndrome
@@ -49,18 +49,34 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 
 ---
 
+## 2026 ESC/ERA CVD–CKD 指引：正式建議更新
+
+適用於失代償 HF 合併 CKD；下列數值與推薦分級取自 [2026 ESC/ERA Recommendation Tables 17–18](https://doi.org/10.1093/eurheartj/ehag098)，不是普世的利尿劑處方。
+
+| 族群／情境 | 建議 | Class / Level |
+|---|---|---|
+| 有 fluid overload、未使用利尿劑、未接受 KRT | 可考慮初始 IV furosemide-equivalent >40 mg | IIa B2 |
+| 慢性使用 loop、未接受 KRT | 可考慮初始 IV 劑量為原每日口服 loop 等效劑量的 2.5 倍 | IIb C |
+| 慢性使用 loop、eGFR ≥20 | 可考慮 upfront acetazolamide + 足量 IV loop | IIa B1 |
+| 未接受 KRT | 可考慮 upfront thiazide + 足量 IV loop | IIb B1 |
+| eGFR >20 | 建議於住院早期啟動 SGLT2i；實務仍須確認穩定及無禁忌 | I B1 |
+| 未接受 KRT | 應考慮於住院初期評估利尿反應 | IIa B1 |
+| 未接受 KRT、仍鬱血且利尿反應佳 | SCr 增加至多 50% 時仍建議持續去鬱血，直到達到並維持充分去鬱血 | I C |
+
+**50% 是特定情境的指引建議（Level C），不是安全保證或允許忽略 AKI 的門檻。** 需同步確認灌流、尿量、電解質與其他 AKI 病因。若進行性惡化、休克或嚴重電解質／酸鹼異常，立即重新評估。
+
 ## Sequential Nephron Blockade：實務優先序
 
 ### 1) 第一線仍是 IV loop diuretic，不要起始就 underdose
 
 - 若病人住院前已在使用 loop diuretic，ACC 住院 HF pathway 建議起始 IV loop 劑量約為 **1–2.5× home oral dose 的 furosemide equivalent**。
 - DOSE 試驗測試的「高劑量」策略也是以 **2.5× home oral dose** 為框架，而不是一律固定成「≥2×」。
-- 對 loop-naïve 病人，應從較低端劑量開始，但仍須快速評估是否達到有效 natriuresis / diuresis。
+- 對 loop-naïve 病人，起始劑量須依容量、腎功能及臨床情境個別化；若為失代償 HF 合併 CKD、fluid overload、未使用利尿劑且未接受 KRT，2026 ESC/ERA Table 17 建議可考慮初始 IV furosemide-equivalent >40 mg（IIa B2）。仍須快速評估有效 natriuresis / diuresis。
 
 ### 2) 早期判讀反應：重點不是等到隔天，而是前幾小時就看
 
 - 可用 **2 小時 spot urine sodium（UNa）** 與早期尿量判讀初始 loop response。
-- 當代 acute HF decongestion literature 常把 **2h spot UNa <50–70 mmol/L** 視為反應不足訊號；PUSH-AHF 的 intensification algorithm 使用 **<70 mmol/L** 來升級治療。
+- 2026 ESC 心衰竭指引以給藥後 **2h spot UNa ≥70 mmol/L 或前 6h UO ≥100 mL/h** 作為滿意反應的實務參考，尿鈉導引利尿治療的推薦為 IIb B1，尚未證實降低死亡或心衰竭再住院；PUSH-AHF 的升級演算法採 UNa <70 mmol/L。既往文獻常用 UNa 50–70 mmol/L 作為目標範圍；應結合容量及灌流，而非孤立數值。
 - 沒有單一 universally accepted numeric cutoff 能完全定義 diuretic resistance，但「adequate loop regimen 之下，早期 natriuresis/diuresis 仍不足」就是核心概念。
 
 ### 3) 如果反應不足，先想的是「強化去充血策略」，不是先因 Cr 上升就退縮
@@ -68,10 +84,10 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 **較合理的 escalation 邏輯：**
 
 1. 確認 loop 劑量是否足夠，必要時先加強 loop。
-2. 若仍反應差，再加入第二位點阻斷（sequential nephron blockade）：
+2. 若反應差可加入第二位點阻斷（sequential nephron blockade）；符合 2026 ESC/ERA 條件者也可在起始時合併，不必一律先等待 loop escalation 失敗：
    - **Acetazolamide 500 mg IV daily**
    - **Thiazide-type diuretic**（例如 HCTZ / metolazone / chlorothiazide）
-3. 病人一旦 hemodynamically stable，可考慮早期啟動 **SGLT2 inhibitor** 作為 GDMT 優化的一部分。
+3. 失代償 HF 合併 CKD 且 eGFR >20 者，新指引建議住院早期啟動 **SGLT2 inhibitor**（I B1）；需先評估臨床穩定、禁忌及 DKA 風險，作為 GDMT 優化而非替代 loop。
 
 ---
 
@@ -86,7 +102,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 - 不過要注意：
   - **沒有證明 3 個月 hard outcome 改善**
   - 後續腎臟分析顯示 treatment period 中 WRF 較多（約 40.5% vs 18.9%），但 **3 個月 creatinine 無差異**
-  - ADVOR **排除了正在使用 SGLT2i 的病人**，因此「acetazolamide + SGLT2i 一起前期使用」的外推仍有限
+  - ADVOR 排除基線 eGFR <20、SBP <90 mmHg 及正在使用 SGLT2i 的病人，因此「acetazolamide + SGLT2i 一起前期使用」的外推仍有限
 
 ### B. 何時 acetazolamide 特別合理？
 
@@ -186,7 +202,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 
 ### 實務建議
 
-- 可接受與不可接受的 Cr rise，**不建議再用固定「≤30–50%」這種單一 cutoff 硬套**
+- 2026 ESC/ERA Table 18 支持特定族群在 SCr 上升至多 50% 時仍續行去鬱血（I C）；不可將此門檻套用於所有 AKI、KRT 或穩定門診啟動藥物的情境。
 - 更好的做法是看：
   1. **decongestion 有沒有成功**
   2. **是否有 hemoconcentration / BNP 下降等支持訊號**
@@ -202,7 +218,7 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
    - 已在 home loop 的 ADHF 病人，起始 IV dose 依 **1–2.5× home oral equivalent** 思考，而不是習慣性低估。
 2. **前幾小時就判讀反應**
    - 以 **2h spot UNa**、早期尿量與 congestion trajectory 判斷是否需要升級。
-3. **需要第二藥時，acetazolamide 可優先考慮**
+3. **符合指引條件可考慮 upfront acetazolamide；不必一律等第二線**
    - 特別是 **HCO3⁻ ≥27 mmol/L** 或代謝性鹼中毒傾向者。
 4. **Thiazide 不是不能用，但要接受它的代價**
    - 尤其是 hypokalemia 與 creatinine rise。
@@ -239,17 +255,19 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 
 ## 容易講錯的地方
 
-- 初始 IV loop 劑量：較符合 ACC 路徑與 DOSE／住院 HF 實務的是 **1–2.5× home oral equivalent**，而不是一律「≥2× home PO」。
+- 初始 IV loop 劑量：ACC 路徑與 DOSE／住院 HF 實務常用 **1–2.5× home oral equivalent**。2026 ESC HF Figure 15 對 chronic users 以原每日口服劑量 2 倍起始，並提醒 CKD 可能需要較高初始 IV 劑量；2026 ESC/ERA Table 17 對失代償 HF 合併 CKD、慢性使用 loop 且未接受 KRT 者，可考慮 2.5 倍（IIb C）。不可視為所有患者的固定處方。
 - ADVOR：**改善 3 日去充血、縮短住院，但未證明 3 個月硬終點改善**。
 - CLOROTIC 的 safety：**creatinine rise / impaired renal function 與 hypokalemia 風險明顯增加**。
 - DICTATE-AHF：**240 randomized（238 analyzed），primary endpoint 未達顯著**。
-- Cr↑ 沒有可接受的固定百分比 cutoff，應**以 decongestion trajectory + AKI red flags 為核心判讀**。
+- Cr↑：新指引提供特定族群至多 50% 的 I C 建議，但沒有普世安全 cutoff；仍應**以 decongestion trajectory、灌流、利尿反應 + AKI red flags 為核心判讀**。
 
 ---
 
 ## 參考來源（Authority websites / PubMed / ClinicalTrials.gov）
 
 ### Authority websites
+- [2026 ESC Guidelines for the management of heart failure](https://doi.org/10.1093/eurheartj/ehag100). *Eur Heart J*. 2026;47(38):5346–5457（Section 7.5.3, Figure 15）
+- [2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease, in collaboration with ERA](https://doi.org/10.1093/eurheartj/ehag098)（Sections 6.3–6.4, Recommendation Tables 17–18）
 - ACC Heart Failure Hospitalization Pathway Toolkit (includes inpatient loop dosing table and hospitalization trajectory framework): <https://www.acc.org/~/media/46BFF67D37B14272BE0970ADD6F6B705.pdf>
 - ACC Trial Summary – DOSE: <https://www.acc.org/latest-in-cardiology/clinical-trials/2011/03/04/21/32/dose>
 - ACC Trial Summary – ADVOR: <https://www.acc.org/latest-in-cardiology/clinical-trials/2022/08/26/04/07/advor>
@@ -281,6 +299,12 @@ Loop diuretic + thiazide + acetazolamide + SGLT2i 的 sequential nephron blockad
 - EMPAG-HF: NCT04049045
 - DICTATE-AHF: NCT04298229
 - PUSH-AHF: NCT04606927
+
+---
+
+## 更新紀錄
+
+- **2026-12-05**：v1.2 更新 2026 ESC/ERA 去鬱血、早期合併利尿劑、SGLT2i 及 WRF 建議；補充適用族群與限制；依 Jarvis 交叉審稿釐清 ESC HF 起始 loop 劑量、CKD 合併 fluid overload 的 diuretic-naïve 族群及尿鈉導引推薦。其他內容未全面重審。
 
 ---
 
