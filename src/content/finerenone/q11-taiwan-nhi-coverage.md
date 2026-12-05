@@ -7,9 +7,9 @@ status: ""
 last_updated: 2026-11-30
 next_review: 2027-01-15
 tags: [finerenone, Kerendia, 可申達, Taiwan, NHI, self-pay, DKD, CKD, decision-note, 健保]
-description: "Finerenone（Kerendia／可申達）在台灣有健保給付嗎？2026-11 最新狀況：尚未納入健保，需自費處方；臺北榮總公告 20 mg 自費價每錠 NT$90（2025-09 起），每月約 NT$2,700。本文整理健保給付現況、自費價格、處方適應族群與門診 shared decision 對話框架。"
+description: "可申達（Kerendia／finerenone）截至 2026-11 仍未納入健保，需自費處方；臺北榮總公告 20 mg 自費價每錠 NT$90（2025-09 起），每月約 NT$2,700。本文整理健保給付現況、自費價格、處方適應族群與門診 shared decision 對話框架。"
 quick_answer: "截至 2026-11-30，finerenone（Kerendia／可申達）仍未納入台灣健保給付，臨床以自費處方為主。門診排序：ACEi/ARB 最適化 → SGLT2i（已有健保給付）→ 對仍有殘餘 albuminuria 且 K 穩定的病人討論 finerenone 自費 add-on。公開可查最新自費價：臺北榮總 20 mg 每錠 NT$90（2025-09-01 起），以 20 mg 每日一次估算約每月 NT$2,700。"
-seo_title: "Finerenone（Kerendia／可申達）有健保嗎？自費價格與處方時機｜2026-11 更新"
+seo_title: "可申達 Kerendia 有健保嗎？finerenone 自費價格｜2026-11"
 ---
 
 > **病人快速回答（2026-11-30 查核）**

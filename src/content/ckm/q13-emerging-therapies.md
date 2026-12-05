@@ -20,9 +20,9 @@ tags:
   - finerenone
   - IgAN
   - pipeline
-description: "2022-2026 重塑 CKM 版圖的新治療（tirzepatide、atrasentan、atacicept、baxdrostat、finerenone 擴展適應症，orforglipron 已核准減重適應症，retatrutide 仍在 phase 3）：核准狀態、證據分層、腎臟科使用情境與台灣可近性。"
+description: "Atrasentan（穩腎優）台灣 2026-06 已核准；atacicept、baxdrostat、orforglipron 美國已核准，台灣查無許可證；另含 tirzepatide、finerenone 擴展適應症與 retatrutide。逐一整理核准狀態、證據等級、腎臟科使用時機與台灣可近性。"
 quick_answer: ""
-seo_title: "Q13 CKM 新興治療：atacicept、atrasentan、tirzepatide、baxdrostat、finerenone | 腎臟科臨床決策"
+seo_title: "腎臟科新藥台灣能用嗎？atrasentan、atacicept、baxdrostat 整理｜CKM"
 ---
 
 ## 臨床問題
