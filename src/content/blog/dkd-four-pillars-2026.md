@@ -3,7 +3,7 @@ title: "2026 DKD 四柱療法完整指南：ACEi/ARB、SGLT2i、Finerenone、GLP
 description: "糖尿病腎臟病（DKD）的四柱療法整合指南。涵蓋 ACEi/ARB、SGLT2i、finerenone、GLP-1 RA 的排序邏輯、合併證據、台灣健保實務與 phenotype-based 決策。整合 KDIGO 2024、ADA 2026 與最新 RCT 證據。"
 category: "臨床整合"
 target_audience: "腎臟科醫師、內分泌科醫師、一般內科醫師"
-last_updated: 2026-04-20
+last_updated: 2026-12-05
 tags: [DKD, four-pillars, SGLT2i, GLP-1RA, finerenone, Kerendia, ACEi, ARB, KDIGO, ADA, 台灣, 健保, 福適佳, 恩排糖, 善纖達, 易週糖, 穩糖優]
 seo_title: "DKD 四柱療法完整指南：SGLT2i、Finerenone、GLP-1 RA 排序與台灣實務（2026）"
 ---
@@ -108,10 +108,12 @@ DKD 治療的絕對基礎。所有後續三柱的 RCT 都是在 max tolerated AC
 
 | 合併 | 最佳證據 | 已證實 | 未證實 |
 |---|---|---|---|
-| **SGLT2i + Finerenone** | CONFIDENCE (N=818, UACR) | Combo UACR ↓52%；hyperkalemia 不增反降 | 硬終點 additivity |
+| **SGLT2i + Finerenone** | CONFIDENCE (N=818, UACR) | Combo UACR ↓52%（180 天） | 硬終點 additivity；合併是否降低 finerenone 的高血鉀風險（未證實） |
 | **SGLT2i + GLP-1 RA** | 各自 RCT + ADA 支持 | 各自 hard outcomes | Dedicated combo RCT |
 | **Finerenone + GLP-1 RA** | FIDELITY subgroup | 效益方向一致 | 無 dedicated RCT |
 | **三柱同時** | Actuarial model + subgroup | 高風險者合理目標 | 無硬終點 RCT |
+
+**CONFIDENCE 高血鉀（預先指定次分析）**：180 天內高血鉀（K⁺ >5.5 mmol/L）比例為合併組 15.1%、finerenone 單用 18.8%、empagliflozin 單用 9.7%；合併組相較 finerenone 單用，高血鉀 odds 無顯著差異（P＝0.85），血鉀平均變化也無差異（P＝0.91）。因此**不能把加上 SGLT2i 當成 finerenone 的「保鉀解法」**，監測節奏照 finerenone 標準。180 天 UACR 降幅的結論不受影響（高血鉀不在 UACR 降幅的因果路徑上）。[Agarwal R, et al. *J Am Coll Cardiol*. 2026;87(7):772–784](https://doi.org/10.1016/j.jacc.2025.10.049)
 
 **重點：合併使用的邏輯是「機轉互補」，不是「已被四柱同時使用的 RCT 證實」。**
 
@@ -181,3 +183,9 @@ DKD 四柱療法的核心邏輯：
 - [SGLT2i Q19 — 多藥策略](/sglt2i/q19-drug-combination-strategy/)
 - [Finerenone Q02 — 與 SGLT2i/GLP-1 RA 排序](/finerenone/q02-vs-sglt2i-glp1ra-sequencing/)
 - [GLP-1 RA Q10 — 四柱整合](/glp1ra/q10-four-pillar-integration/)
+
+---
+
+## 更新紀錄
+
+- **2026-12-05**：勘誤 CONFIDENCE 高血鉀敘述。原文「hyperkalemia 不增反降」過強，改依預先指定次分析（JACC 2026;87:772–784）：合併組相較 finerenone 單用未證實降低高血鉀（P＝0.85）；UACR 結論不變。
