@@ -1,0 +1,75 @@
+---
+// 共用的「訂閱 YouTube 頻道」連結。點擊送 GA4 youtube_subscribe_click（見 Footer.astro）。
+// 只放連結，不嵌入 YouTube、不載入第三方 script，也不顯示訂閱數。
+import { YOUTUBE_CHANNEL } from '../lib/podcast';
+
+interface Props {
+	placement: 'homepage' | 'footer' | 'article' | 'podcast_hub';
+	variant?: 'button' | 'inline';
+	label?: string;
+}
+const { placement, variant = 'button', label = '訂閱 YouTube 頻道' } = Astro.props;
+---
+
+<a
+	class:list={['yt-subscribe', `yt-subscribe--${variant}`]}
+	href={YOUTUBE_CHANNEL.subscribeUrl}
+	target="_blank"
+	rel="noopener"
+	data-nd-cta="youtube_subscribe"
+	data-cta-placement={placement}
+	data-cta-platform="youtube"
+>
+	<svg class="yt-icon" viewBox="0 0 24 17" width="20" height="14" aria-hidden="true" focusable="false">
+		<rect width="24" height="17" rx="4" fill="currentColor"></rect>
+		<path d="M9.6 4.6v7.8L16 8.5z" class="yt-play"></path>
+	</svg>
+	<span>{label}</span>
+	<span class="sr-only">（在新分頁開啟 YouTube）</span>
+</a>
+
+<style>
+	.yt-subscribe {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45em;
+		text-decoration: none;
+		font-weight: 600;
+		line-height: 1.3;
+	}
+	/* YouTube 紅用 #CC0000：白字對比 5.9:1，符合 WCAG AA（純 #FF0000 只有 4.0:1） */
+	.yt-subscribe--button {
+		background: #cc0000;
+		color: #fff;
+		padding: 0.55em 1em;
+		border-radius: 999px;
+		min-height: 44px;
+		box-sizing: border-box;
+	}
+	.yt-subscribe--button .yt-icon {
+		color: #fff;
+	}
+	.yt-subscribe--button .yt-play {
+		fill: #cc0000;
+	}
+	.yt-subscribe--button:hover,
+	.yt-subscribe--button:focus-visible {
+		background: #a30000;
+		color: #fff;
+	}
+	.yt-subscribe--inline {
+		color: var(--accent-dark);
+		text-decoration: underline;
+		text-underline-offset: 2px;
+	}
+	.yt-subscribe--inline .yt-icon {
+		color: #cc0000;
+	}
+	.yt-subscribe--inline .yt-play {
+		fill: #fff;
+	}
+	.yt-subscribe:focus-visible {
+		outline: 3px solid var(--accent);
+		outline-offset: 2px;
+	}
+</style>

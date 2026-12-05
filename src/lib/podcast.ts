@@ -15,6 +15,25 @@ export const PODCAST_SHOW = {
 	],
 };
 
+// YouTube 頻道（2026-12-05 核對：@NephroDecisionsTW 與上方頻道 ID UCiD-Rnav41gVk3T0SzFt5bA 為同一頻道）。
+// 公開播放清單目前只有一個（全部集數）；沒有公開的「臨床／腎友」分系列清單，
+// 所以系列入口導向 /listen/ 的分組，不要自行猜播放清單網址。
+export const YOUTUBE_CHANNEL = {
+	handle: '@NephroDecisionsTW',
+	url: 'https://www.youtube.com/@NephroDecisionsTW',
+	subscribeUrl: 'https://www.youtube.com/@NephroDecisionsTW?sub_confirmation=1',
+	playlistUrl: 'https://www.youtube.com/playlist?list=PLJ12H9l3fERI',
+};
+
+export type EpisodeSeries = 'clinical' | 'patient' | 'other';
+
+// 依標題前綴分系列：【臨床】＝臨床決策系列、【腎友】＝腎友衛教系列。
+export function episodeSeries(title: string): EpisodeSeries {
+	if (title.startsWith('【臨床】')) return 'clinical';
+	if (title.startsWith('【腎友】')) return 'patient';
+	return 'other';
+}
+
 export type PodcastEpisode = {
 	episode: string;
 	title: string;
