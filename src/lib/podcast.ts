@@ -151,6 +151,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'macIsKdXOPQ',
 		appleEpisodeId: '1000805798399',
 	},
+	'/patient/brain-sleep-quality-of-life/': {
+		episode: 'EP19',
+		title: '【腎友】洗腎後總是睡不好，怎麼辦？',
+		firstoryStoryId: 'cmx9tw3e4001a01xagv4v4mmg',
+		youtubeId: '-sSa_gC4oJw',
+		appleEpisodeId: '1000805810617',
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
