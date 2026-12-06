@@ -2,7 +2,7 @@
 question_id: Q02
 title: "GLP-1 RA 在 non-diabetic CKD 是否有腎保護角色？"
 category: "啟用決策 (Initiation)"
-version: "v1.3"
+version: "v1.3.1"
 status: ""
 last_updated: 2026-12-06
 next_review: 2027-06-06
@@ -32,8 +32,8 @@ Non-diabetic CKD 佔 CKD 族群的相當比例，但目前大多數 GLP-1 RA 的
 | Trial | Year | Population | Key Finding | LOE |
 |-------|------|-----------|-------------|-----|
 | **SMART** | 2024 線上／2025 卷期 | BMI ≥27 + non-diabetic CKD（eGFR ≥25、UACR ≥30 且 <3500 mg/g）, N=101 | Semaglutide 2.4 mg/週，24 週 UACR 相對 placebo 下降 **52.1%**（95% CI −65.5 至 −33.4）；GI adverse events 較多。直接 RCT 但為 surrogate renal endpoint、追蹤短 | B |
-| **SELECT（主試驗）** | 2023 | 年齡 ≥45、BMI ≥27、既存 ASCVD、無糖尿病, N=17,604 | Primary MACE HR **0.80**。預先指定的基線 eGFR <60 子群（n=1,898，10.8%）MACE **HR 0.69**（95% CI 0.52–0.91，依 KDIGO 2027 草案引述）。屬心血管次級預防證據 | B |
-| **SELECT kidney analysis** | 2024 | 同 SELECT 全體 | 預先指定的五成分 kidney composite **HR 0.78**（0.63–0.96），主要由新發生持續大量白蛋白尿與持續 eGFR 下降 ≥50% 驅動。基線 eGFR <60 子群（n=1,908，與 MACE 子群分母不同）**HR 0.97**（0.70–1.34），未證實顯著效益（interaction P=0.06）。非 dedicated CKD outcome trial | B |
+| **SELECT（主試驗）** | 2023 | 年齡 ≥45、BMI ≥27、既存 ASCVD、無糖尿病, N=17,604 | Primary MACE HR **0.80**。預先指定的基線 eGFR <60 子群（n=1,898，10.8%）MACE **HR 0.69**（95% CI 0.52–0.90；原始研究 Supplementary Figure S5。KDIGO 2027 草案引述上限為 0.91，本頁採原始研究數字）。屬心血管次級預防證據 | B |
+| **SELECT kidney analysis** | 2024 | 同 SELECT 全體 | 預先指定的五成分 kidney composite **HR 0.78**（0.63–0.96），主要由新發生持續大量白蛋白尿與持續 eGFR 下降 ≥50% 驅動。基線 eGFR <60 子群（n=1,908，與 MACE 子群分母不同）**HR 0.97**（95% CI 0.70–1.34），未達統計顯著（interaction P=0.06）；此複合終點包含新發生持續大量白蛋白尿。非 dedicated CKD outcome trial | B |
 | **FLOW** | 2024（NEJM） | T2DM + CKD（eGFR 25–75 + 高 UACR） | Primary composite HR **0.76**。第一個以 primary kidney outcome 證實 GLP-1 RA 腎保護的 RCT，但**限於 T2DM + CKD，不可直接外推至 non-DM CKD** | A（僅限 T2DM） |
 | **TREASURE-CKD** | 已完成（2026-07-30），結果未公布（NCT05536804） | CKD 族群（tirzepatide）, n=134 | 主要終點為 52 週 MRI 腎竇脂肪變化（mechanistic）。非 hard renal outcome confirmation trial | — |
 
@@ -46,7 +46,7 @@ Non-diabetic CKD 佔 CKD 族群的相當比例，但目前大多數 GLP-1 RA 的
 | **2026 AHA/ACC/ADA/ASN CKM 指引** | 2026 | §6.2.1 Rec 2：CKM stage 4、BMI ≥27 且有 ASCVD 者，使用有心血管獲益證據的 GLP-1-based therapy 以降低心血管事件；目標是 CV events，不是腎臟保護 | COR 1, LOE B-R |
 | **ADA 2026** | 2026 | GLP-1 RA 屬有 cardiorenal benefit 的優先 glucose-lowering class，但 CKD 推薦主要在 T2DM 框架下 | A（T2DM 限定） |
 
-KDIGO 2027 草案的對象比本頁所說的「以肥胖為主或心血管代謝風險高」更窄：必須同時有 ASCVD，而且依據是心血管效益（SELECT 的 CKD 子群），不是已證實的腎臟保護。草案公開意見徵求已於 2026-11-04 截止，定稿前仍可能修改；草案不是正式指引，也不是台灣適應症或健保給付依據。草案逐條重點見 [KDIGO 2027 CKD 用藥草案重點](/blog/kdigo-2027-ckd-medications-draft/)。
+KDIGO 2027 草案的對象比常見的「以肥胖為主或心血管代謝風險高」說法更窄：必須同時有 ASCVD，而且依據是心血管效益（SELECT 的 CKD 子群），不是已證實的腎臟保護。草案公開意見徵求已於 2026-11-04 截止，定稿前仍可能修改；草案不是正式指引，也不是台灣適應症或健保給付依據。草案逐條重點見 [KDIGO 2027 CKD 用藥草案重點](/blog/kdigo-2027-ckd-medications-draft/)。
 
 ---
 
@@ -55,8 +55,9 @@ KDIGO 2027 草案的對象比本頁所說的「以肥胖為主或心血管代謝
 ### 建議做法 ✅
 
 1. **Non-diabetic CKD + 既存 ASCVD + BMI ≥27（直接證據最強）**
-   - SELECT 的納入條件正是這個族群；eGFR <60 子群 MACE HR 0.69
-   - 使用理由是 **心血管次級預防**；同一子群的腎臟複合終點 HR 0.97（0.70–1.34），不應宣稱已證實保腎
+   - SELECT 主試驗納入年齡 ≥45 歲、BMI ≥27 kg/m²、具有既存心血管疾病且無糖尿病的成人，並未要求所有受試者均患有 CKD。因此，對於同時合併 CKD 的病人，應進一步參考其腎功能子群分析
+   - 基線 eGFR <60 子群：MACE（n=1,898）HR 0.69（95% CI 0.52–0.90）；腎臟複合終點（n=1,908，包含大量白蛋白尿）HR 0.97（95% CI 0.70–1.34），未達統計顯著。兩項分析分母不同
+   - 使用理由是 **心血管次級預防**，不應宣稱已證實保腎
    - 2026 CKM 指引 §6.2.1 Rec 2（COR 1, LOE B-R）；KDIGO 2027 草案 Rec 1.3.2（2B，草案）
    - 證據等級：Moderate（CV 子群，非 dedicated CKD trial）
 
@@ -170,6 +171,7 @@ Non-diabetic CKD 病人評估 GLP-1 RA
 
 ## 更新紀錄
 
+- **2026-12-06（v1.3.1）**：SELECT 適用族群措辭釐清（主試驗未要求 CKD，合併 CKD 者參考腎功能子群）；eGFR <60 MACE 子群 95% CI 改採原始研究 Supplementary Figure S5 的 0.52–0.90（KDIGO 2027 草案引述為 0.91）；註明腎臟複合終點包含大量白蛋白尿、兩項子群分析分母不同。
 - **2026-12-06**：醫學勘誤（配合 Podcast EP22）。SELECT 拆為 2023 主試驗與 2024 腎臟分析，補 eGFR <60 子群（MACE HR 0.69；腎臟複合終點 HR 0.97，兩者分母不同）及原文 DOI；SMART 補正式卷期與納入條件；臨床建議與流程圖改以「既存 ASCVD 且 BMI ≥27」為 SELECT 適用條件，無 ASCVD 者依體重管理適應症評估；新增 2026 CKM 指引 §6.2.1；TREASURE-CKD 更正為已完成、結果未公布；更新 next_review。
 - **2026-10-16**：KDIGO 2027 CKD 用藥更新公開審閱草案（2026-10）新增無糖尿病 CKD 合併 ASCVD 與過重／肥胖的 GLP-1-based therapy 建議（2B），更新指引表與待追蹤項目；本頁其餘內容未重審。
 
