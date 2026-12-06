@@ -40,6 +40,7 @@ export type PodcastEpisode = {
 	firstoryStoryId: string;
 	youtubeId: string;
 	appleEpisodeId?: string; // Apple Podcasts 單集 ID（?i=…），取自 iTunes lookup API
+	alsoOn?: string[]; // 同一集也顯示在這些文章（文章頁會出現單集區塊；/listen/ 只列一次，連到主文章）
 };
 
 // key = 文章路徑（含結尾斜線）
@@ -184,9 +185,17 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: '7kMduMNkYUU',
 		appleEpisodeId: '1000805830954',
 	},
+	'/dialysis/edu-05-hd-complications/': {
+		episode: 'EP21',
+		title: '【腎友】洗腎時一直抽筋，是水脫太多嗎？',
+		firstoryStoryId: 'cmxb6p2jh04yd01xq0updfdmh',
+		youtubeId: '8LWrjmg2mAE',
+		appleEpisodeId: '1000805941821', // 2026-12-06 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
+		alsoOn: ['/dialysis/edu-07-fluid-weight/'],
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
 	const p = pathname.endsWith('/') ? pathname : `${pathname}/`;
-	return PODCAST_EPISODES[p];
+	return PODCAST_EPISODES[p] ?? Object.values(PODCAST_EPISODES).find((ep) => ep.alsoOn?.includes(p));
 }
