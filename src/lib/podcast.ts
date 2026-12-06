@@ -193,6 +193,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		appleEpisodeId: '1000805941821', // 2026-12-06 取自 Apple Podcasts 節目頁（lookup API 尚未同步）
 		alsoOn: ['/dialysis/edu-07-fluid-weight/'],
 	},
+	'/glp1ra/q02-nondm-ckd/': {
+		episode: 'EP22',
+		title: '【臨床】沒有糖尿病的 CKD，該用 GLP-1 RA 嗎？',
+		firstoryStoryId: 'cmxbnctfe05dn0102c0zf8yyv',
+		youtubeId: 's6XTljCvkm8',
+		appleEpisodeId: '1000805981122',
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {

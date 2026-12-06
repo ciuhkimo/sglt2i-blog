@@ -171,6 +171,7 @@ Non-diabetic CKD 病人評估 GLP-1 RA
 
 ## 更新紀錄
 
+- **2026-12-06**：新增 Podcast EP22「【臨床】沒有糖尿病的 CKD，該用 GLP-1 RA 嗎？」Firstory／YouTube／Apple Podcasts 連結；醫學內容未變更（同 v1.3.1）。
 - **2026-12-06（v1.3.1）**：SELECT 適用族群措辭釐清（主試驗未要求 CKD，合併 CKD 者參考腎功能子群）；eGFR <60 MACE 子群 95% CI 改採原始研究 Supplementary Figure S5 的 0.52–0.90（KDIGO 2027 草案引述為 0.91）；註明腎臟複合終點包含大量白蛋白尿、兩項子群分析分母不同。
 - **2026-12-06**：醫學勘誤（配合 Podcast EP22）。SELECT 拆為 2023 主試驗與 2024 腎臟分析，補 eGFR <60 子群（MACE HR 0.69；腎臟複合終點 HR 0.97，兩者分母不同）及原文 DOI；SMART 補正式卷期與納入條件；臨床建議與流程圖改以「既存 ASCVD 且 BMI ≥27」為 SELECT 適用條件，無 ASCVD 者依體重管理適應症評估；新增 2026 CKM 指引 §6.2.1；TREASURE-CKD 更正為已完成、結果未公布；更新 next_review。
 - **2026-10-16**：KDIGO 2027 CKD 用藥更新公開審閱草案（2026-10）新增無糖尿病 CKD 合併 ASCVD 與過重／肥胖的 GLP-1-based therapy 建議（2B），更新指引表與待追蹤項目；本頁其餘內容未重審。
