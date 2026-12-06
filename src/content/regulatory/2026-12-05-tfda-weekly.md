@@ -5,7 +5,7 @@ last_updated: 2026-12-06
 week_start: 2026-11-29
 week_end: 2026-12-05
 content_type: regulatory_weekly
-review_status: needs_physician_review
+review_status: physician_reviewed
 ai_assisted: true
 tags:
   - TFDA
