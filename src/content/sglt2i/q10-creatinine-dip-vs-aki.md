@@ -176,3 +176,4 @@ eGFR 下降幅度？              → 尋找其他 AKI 誘因
 - [Finerenone Q04 — eGFR 門檻（early dip 解讀）](/finerenone/q04-egfr-threshold/)
 - [CKM Q07 — 急性心腎症候群（pseudo-WRF）](/ckm/q07-acute-cardiorenal-role/)
 - [CKM Q15 — CKM Biomarkers 解讀](/ckm/q15-ckm-biomarkers/)
+- [臨床專題：肌酸酐上升，究竟該不該停藥？](/blog/creatinine-rise-medication-decisions/) — 四個臨床情境與五問決策框架

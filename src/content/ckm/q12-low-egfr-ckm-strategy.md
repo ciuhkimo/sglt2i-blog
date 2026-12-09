@@ -355,6 +355,7 @@ KRT 準備同步進行：
 
 - [SGLT2i Q04 — eGFR 20-30 門檻](/sglt2i/q04-egfr-20-30-threshold/) — SGLT2i 在 advanced CKD 啟用邊界
 - [SGLT2i Q15 — AKI Stop Decision](/sglt2i/q15-aki-stop-decision/) — AKI 後決策
+- [臨床專題：肌酸酐上升，究竟該不該停藥？](/blog/creatinine-rise-medication-decisions/) — 四個臨床情境與五問決策框架
 - [Finerenone Q04 — eGFR 門檻](/finerenone/q04-egfr-threshold/) — Finerenone 在 advanced CKD
 - [Finerenone Q10 — 特殊族群（含 NDKD / IgAN）](/finerenone/q10-special-populations/)
 - [偏鄉腎臟科醫師到底在做什麼？](/rural-nephrology/01-rural-nephrology-role/) — advanced CKD 共照在地視角
