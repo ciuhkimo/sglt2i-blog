@@ -3,13 +3,16 @@
 // - Firstory 單集 ID 取自官方 RSS（feed.firstory.me/rss/user/cmda93lh201rl01vcdaha5otp）
 // - YouTube 影片 ID 取自頻道公開 feed（只列公開影片）
 // - Apple 單集 ID 取自 itunes.apple.com/lookup?id=6840243327&entity=podcastEpisode（2026-11-29 核對）
-// 新增單集時：從 RSS / YouTube 後台複製，不要猜 URL。Spotify 待確認、SoundOn 暫緩。
+// 新增單集時：從 RSS / YouTube 後台複製，不要猜 URL。Spotify 待確認、SoundOn 暫緩、YouTube Music 待收錄驗證。
 
 export const PODCAST_SHOW = {
 	name: 'Nephro Decisions｜腎臟科臨床決策',
 	links: [
 		{ label: 'Firstory', href: 'https://open.firstory.fm/user/nephrodecisions' },
 		{ label: 'Apple Podcasts', href: 'https://podcasts.apple.com/tw/podcast/id6840243327' },
+		// YouTube Podcast 節目頁（2026-12-11 建置，前台已人工驗證；收錄 EP01–EP22，SP01 預排 12/13 08:00）。
+		// 不經 Firstory RSS 匯入。YouTube Music 尚未搜尋到，驗證前不要加 Music 連結。
+		{ label: 'YouTube Podcast', href: 'https://www.youtube.com/@NephroDecisionsTW/podcasts' },
 		{ label: 'YouTube', href: 'https://www.youtube.com/channel/UCiD-Rnav41gVk3T0SzFt5bA' },
 		{ label: 'RSS', href: 'https://feed.firstory.me/rss/user/cmda93lh201rl01vcdaha5otp' },
 	],
