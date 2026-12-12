@@ -3,7 +3,7 @@ title: "肌酸酐上升，究竟該不該停藥？——從四個臨床情境建
 description: "同樣由 1.5 升到 1.9 mg/dL，SGLT2i 起始、ARB 增量、心衰竭去鬱血與感染合併 AKI 的處置並不相同。本文以四個虛構教學病例整理 AKI 診斷、不同 30% 門檻、藥物專屬證據，以及 Safety Gate、五問框架與六項 Restart Plan。"
 category: "臨床整合"
 target_audience: "腎臟科醫師、心臟科醫師、內科醫師、臨床藥師"
-last_updated: 2026-12-09
+last_updated: 2026-12-12
 tags: [肌酸酐, eGFR, AKI, SGLT2i, RAS inhibitor, ACEi, ARB, 心衰竭, 去鬱血, 復藥, KDIGO, 臨床決策]
 seo_title: "肌酸酐上升要停藥嗎？SGLT2i、ARB、心衰竭利尿與 AKI 後復藥的五問決策框架"
 about_condition: "急性腎損傷"
