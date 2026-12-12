@@ -14,8 +14,10 @@ export const PODCAST_SHOW = {
 		// 不經 Firstory RSS 匯入。YouTube Music 尚未搜尋到，驗證前不要加 Music 連結。
 		{ label: 'YouTube Podcast', href: 'https://www.youtube.com/@NephroDecisionsTW/podcasts' },
 		{ label: 'YouTube', href: 'https://www.youtube.com/channel/UCiD-Rnav41gVk3T0SzFt5bA' },
+		// Firstory FLink 統一入口（2026-12-12 核對：Firstory、Spotify、Apple、KKBOX、Pocket Casts、YouTube、官網）。platform 供 GA4 使用。
+		{ label: '更多平台（Spotify、KKBOX 等）', href: 'https://open.firstory.fm/user/nephrodecisions/platforms', platform: 'firstory_flink' },
 		{ label: 'RSS', href: 'https://feed.firstory.me/rss/user/cmda93lh201rl01vcdaha5otp' },
-	],
+	] as { label: string; href: string; platform?: string }[],
 };
 
 // YouTube 頻道（2026-12-05 核對：@NephroDecisionsTW 與上方頻道 ID UCiD-Rnav41gVk3T0SzFt5bA 為同一頻道）。

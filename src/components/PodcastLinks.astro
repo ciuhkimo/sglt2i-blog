@@ -25,7 +25,7 @@ const SubHeading = headingLevel === 'h2' ? 'h3' : 'h4';
 	<p class="podcast-lead">把網站上的臨床決策與腎友衛教，做成可以通勤時聽的單集。每集都對應一篇網站原文，數字與劑量請以文字版為準。</p>
 	<ul class="podcast-platforms">
 		{PODCAST_SHOW.links.map((l) => {
-			const platform = l.label.toLowerCase().replace(/\s+/g, '_');
+			const platform = l.platform ?? l.label.toLowerCase().replace(/\s+/g, '_');
 			return (
 				<li><a href={l.href} target="_blank" rel="noopener" data-podcast-platform={platform} data-podcast-episode="show" data-nd-cta="podcast_listen" data-cta-placement="podcast_hub" data-cta-platform={platform}>{l.label}</a></li>
 			);
