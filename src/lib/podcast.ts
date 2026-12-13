@@ -10,7 +10,7 @@ export const PODCAST_SHOW = {
 	links: [
 		{ label: 'Firstory', href: 'https://open.firstory.fm/user/nephrodecisions' },
 		{ label: 'Apple Podcasts', href: 'https://podcasts.apple.com/tw/podcast/id6840243327' },
-		// YouTube Podcast 節目頁（2026-12-11 建置，前台已人工驗證；收錄 EP01–EP22，SP01 預排 12/13 08:00）。
+		// YouTube Podcast 節目頁（2026-12-11 建置，前台已人工驗證；收錄 EP01–EP22；SP01 已於 2026-12-13 上架）。
 		// 不經 Firstory RSS 匯入。YouTube Music 尚未搜尋到，驗證前不要加 Music 連結。
 		{ label: 'YouTube Podcast', href: 'https://www.youtube.com/@NephroDecisionsTW/podcasts' },
 		{ label: 'YouTube', href: 'https://www.youtube.com/channel/UCiD-Rnav41gVk3T0SzFt5bA' },
@@ -204,6 +204,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		firstoryStoryId: 'cmxbnctfe05dn0102c0zf8yyv',
 		youtubeId: 's6XTljCvkm8',
 		appleEpisodeId: '1000805981122',
+	},
+	'/blog/creatinine-rise-medication-decisions/': {
+		episode: 'SP01',
+		title: '【臨床】肌酸酐上升，究竟該不該停藥？',
+		firstoryStoryId: 'cmxfzpl7w05wc01yaghw3f6z4',
+		youtubeId: 'zZ5iabJA4H0',
+		appleEpisodeId: '1000807191969', // 2026-12-13 取自 iTunes lookup API
 	},
 };
 
