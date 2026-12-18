@@ -1,9 +1,9 @@
 ---
 title: "2026 DKD 四柱療法完整指南：ACEi/ARB、SGLT2i、Finerenone、GLP-1 RA 的排序與整合"
-description: "糖尿病腎臟病（DKD）的四柱療法整合指南。涵蓋 ACEi/ARB、SGLT2i、finerenone、GLP-1 RA 的排序邏輯、合併證據、台灣健保實務與 phenotype-based 決策。整合 KDIGO 2024、ADA 2026 與最新 RCT 證據。"
+description: "糖尿病腎臟病（DKD）的四柱療法整合指南。涵蓋 ACEi/ARB、SGLT2i、finerenone、GLP-1 RA 的排序邏輯、合併證據、台灣健保實務與 phenotype-based 決策。整合 KDIGO 2024、ADA 2027 與最新 RCT 證據。"
 category: "臨床整合"
 target_audience: "腎臟科醫師、內分泌科醫師、一般內科醫師"
-last_updated: 2026-12-05
+last_updated: 2026-12-18
 tags: [DKD, four-pillars, SGLT2i, GLP-1RA, finerenone, Kerendia, ACEi, ARB, KDIGO, ADA, 台灣, 健保, 福適佳, 恩排糖, 善纖達, 易週糖, 穩糖優]
 seo_title: "DKD 四柱療法完整指南：SGLT2i、Finerenone、GLP-1 RA 排序與台灣實務（2026）"
 ---
@@ -13,7 +13,7 @@ seo_title: "DKD 四柱療法完整指南：SGLT2i、Finerenone、GLP-1 RA 排序
 - DKD 的治療已從「ACEi/ARB 單柱」進入「四柱療法」時代
 - 四柱：**ACEi/ARB**（血流動力學）→ **SGLT2i**（管球迴饋 + 代謝）→ **Finerenone**（抗纖維化/抗發炎）→ **GLP-1 RA**（代謝 + 抗動脈粥狀硬化）
 - 排序不是固定的線性階梯，而是 **phenotype-driven**
-- ADA 2026 已允許 SGLT2i + finerenone 同時啟動（UACR ≥100, eGFR 30–90）
+- ADA 2027 Rec 11.14：T2DM 且 UACR ≥100 mg/g、eGFR 30–90、已用 RAS 抑制劑者，可考慮 SGLT2i + finerenone 同時起始（B）
 - **目前沒有四柱同時使用的硬終點 RCT**，但各自的硬終點證據已充分
 - 台灣實務：SGLT2i 健保已給付；finerenone 自費；GLP-1 RA 健保綁 HbA1c
 
@@ -93,8 +93,8 @@ DKD 治療的絕對基礎。所有後續三柱的 RCT 都是在 max tolerated AC
 
 | 臨床情境 | 1st add | 2nd add | 3rd add | 理由 |
 |---|---|---|---|---|
-| **典型 albuminuric DKD** | SGLT2i | Finerenone | GLP-1 RA | 最符合 KDIGO 2024 + ADA 2026 |
-| **重度蛋白尿（UACR ≥100, eGFR 30–90）** | **SGLT2i + Finerenone 同時** | GLP-1 RA | — | ADA 2026 Rec 11.9；CONFIDENCE |
+| **典型 albuminuric DKD** | SGLT2i | Finerenone | GLP-1 RA | 最符合 KDIGO 2024 + ADA 2027 |
+| **重度蛋白尿（UACR ≥100, eGFR 30–90）** | **SGLT2i + Finerenone 同時** | GLP-1 RA | — | ADA 2027 Rec 11.14（B）；CONFIDENCE |
 | **肥胖 / ASCVD 主導** | GLP-1 RA 或並列 SGLT2i | SGLT2i | Finerenone | SELECT + FLOW 證據 |
 | **低 eGFR（25–45）** | SGLT2i | Finerenone 10 mg | GLP-1 RA | 三柱皆有此帶證據 |
 | **HFmrEF / HFpEF + DKD** | SGLT2i | Finerenone | GLP-1 RA | FINEARTS-HF + EMPEROR-Preserved |
@@ -190,5 +190,6 @@ DKD 四柱療法的核心邏輯：
 
 ## 更新紀錄
 
+- **2026-12-18**：指引出處由 ADA 2026 更新為 ADA 2027（ADA Standards of Care in Diabetes—2027, Section 11（Diabetes Care 2027;50[Suppl 1]:S279–S295，[doi:10.2337/dc27-S011](https://doi.org/10.2337/dc27-S011)））。SGLT2i 與 finerenone 同時起始的條文編號，2027 版為 **Rec 11.14**（B）；原文標示的「Rec 11.9」在 2027 版已改為血壓目標，特此更正。
 - **2026-12-05**：新增 2027-01-01 起的 GLP-1 RA 健保給付更新（Ozempic HbA1c 門檻 >8.0%；不得與 SGLT2i／DPP-4i 併用；心血管事件途徑），依健保署修訂對照表。
 - **2026-12-05**：勘誤 CONFIDENCE 高血鉀敘述。原文「hyperkalemia 不增反降」過強，改依預先指定次分析（JACC 2026;87:772–784）：合併組相較 finerenone 單用未證實降低高血鉀（P＝0.85）；UACR 結論不變。

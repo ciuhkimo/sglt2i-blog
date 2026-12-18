@@ -2,9 +2,9 @@
 question_id: Q11
 title: "eGFR 下降 <30% 是否可接受？"
 category: "監測判讀 (Monitoring)"
-version: "v1.8"
+version: "v1.9"
 status: ""
-last_updated: 2026-04-03
+last_updated: 2026-12-18
 next_review: 2026-09-17
 seo_title: "SGLT2i 後 eGFR 下降多少可接受？30% 閾值解析"
 description: "KDIGO 2024 建議 SGLT2i 啟用後 eGFR 下降<30% 屬可接受範圍。本文涵蓋 30% 閾值的證據來源、三層判讀框架、監測時間點建議與需要停藥的警示情境。"
@@ -45,7 +45,7 @@ KDIGO 2024 的立場：SGLT2i 啟動或使用通常不需要因此改變 CKD 監
 | Guideline | Year | Recommendation | Strength |
 |-----------|------|---------------|----------|
 | KDIGO | 2024 | **PP 2.1.3/2.1.4**：SGLT2i initiation/use 通常不需改變 CKD 監測頻率；起始後可逆的 eGFR 下降一般不是停藥理由；hemodynamic therapy 後 >30% 超過預期 variability，應評估原因；一般 subsequent testing >20% 超過預期。**PP 3.7.1**：SGLT2i once initiated，可合理持續使用至 eGFR <20 mL/min/1.73m²，除非不耐受或已開始 KRT（generic CKD，非限 T2DM）。*⚠️ <20%/20–30%/>30% 三層為 practical heuristic，非 KDIGO 官方正式條文分級。* | **Practice Point**（PP 2.1.3/2.1.4/3.7.1；非正式 graded recommendation） |
-| ADA | 2026 | **適用族群：T2DM 合併 CKD**。ADA 2026 recommends SGLT2i initiation at eGFR ≥20 mL/min/1.73m²（T2D + CKD），可持續至 kidney failure；並直接寫到：**"Similar rises in creatinine are seen at the initiation of SGLT2 inhibitors … and the medication should not be discontinued."**（此句為 ADA 2026 直接支持的核心內容，可直接歸因）。*⚠️ ADA 此處的適用脈絡為 T2DM + CKD，非 generic CKD；ADA 未提供 SGLT2i-specific 的 30% 停藥閾值，亦無 KDIGO 那種「不需因此改變 CKD monitoring frequency」的原句；ADA 11.4d 的 ≤30% creatinine 條文係針對 RAS blockade，不適用於 SGLT2i；監測頻率與 30% 閾值仍以 KDIGO 2024 為主要依據。* | **Formal recommendation**（ADA 11.7a：eGFR ≥20 啟用、持續至 kidney failure）+ **narrative support**（「creatinine rise 不應停藥」為正文敘述句，非正式條文）（T2DM + CKD 脈絡） |
+| ADA | 2027 | **適用族群：T2DM 合併 CKD**。**Rec 11.11**：SGLT2i 在 eGFR ≥20 起始，可安全續用至透析或腎移植（A）；**Rec 11.16**：eGFR <20、尚未透析者可安全續用（腎臟 B、心血管 C）。**Rec 11.10c**（RAS 阻斷，非 SGLT2i）：沒有細胞外液不足時，eGFR 下降 **≤30%** 可繼續 RAS 阻斷（A）；注意原文用的是 **eGFR 下降**，不可換成等比例的 creatinine 上升。*⚠️ ADA 2026 曾在正文寫到 SGLT2i 起始時的 creatinine 上升不應停藥；本站 2026-12-18 查閱 ADA 2027 第 11 章全文，未再找到這一句，故不再以 ADA 作為這句話的出處。SGLT2i 起始 dip 的判讀與 30% 閾值，仍以 KDIGO 2024 為主要依據。* | **Formal recommendation**（Rec 11.11、11.16；11.10c 僅適用 RAS 阻斷） |
 | ESC | 2023 | **適用族群：糖尿病（T2DM）合併 CKD**（ESC 2023 Diabetes guideline 脈絡）。ESC 2023 **直接支持**在 CKD 且糖尿病患者中，SGLT2i 可在至少 eGFR ≥20 mL/min/1.73m² 時啟用；once initiated，可 continued until the need for KRT。*⚠️ ESC 2023 此處的核心適用對象為 CKD + T2DM，非 generic CKD；「mild eGFR decline alone should not prompt discontinuation」此精確措辭在已審閱的 ESC 2023 指南文本中未能直接定位，仍屬方向一致之推論而非 verbatim。* | **Narrative support**（ESC 2023 guideline 正文支持：eGFR ≥20 啟用、once initiated 持續至 KRT；「mild decline 不停藥」方向一致，exact wording 未直接定位）（T2DM + CKD 脈絡） |
 
 ---
@@ -128,8 +128,8 @@ SGLT2i 治療中的 eGFR 監測
 
 ## Metadata
 - **Certainty Level**: High（大型 RCT + KDIGO 2024 明確指南）
-- **Evidence Sources**: 9+ 篇（EMPA-KIDNEY、DAPA-CKD main trial、DAPA-CKD prespecified post hoc analysis 2022、CREDENCE main trial、Herrington 2025 IPD meta N=23,340、KDIGO 2024、ADA 2026、ESC 2023，以及對應 ClinicalTrials.gov 登錄 NCT03594110 / NCT03036150 / NCT02065791）
-- **Guideline Concordance**: KDIGO 2024 直接支持「reversible dip 不是停藥理由、>30% 應進一步評估」；ADA 2026 直接支持「SGLT2i 起始 creatinine rise 不應停藥、eGFR ≥20 可啟用持續至 kidney failure」（已核實）；ESC 2023 直接支持「持續使用至 KRT 前、CKD 患者至少 eGFR ≥20 啟用」（已核實）；「mild eGFR decline alone 不停藥」之 ESC exact wording 未直接定位，為與 ESC 立場一致之推論；三層 <20/20–30/>30% 為 practical heuristic，非 KDIGO 官方條文分級
+- **Evidence Sources**: 9+ 篇（EMPA-KIDNEY、DAPA-CKD main trial、DAPA-CKD prespecified post hoc analysis 2022、CREDENCE main trial、Herrington 2025 IPD meta N=23,340、KDIGO 2024、ADA 2027、ESC 2023，以及對應 ClinicalTrials.gov 登錄 NCT03594110 / NCT03036150 / NCT02065791）
+- **Guideline Concordance**: KDIGO 2024 直接支持「reversible dip 不是停藥理由、>30% 應進一步評估」；ADA 2027 直接支持「eGFR ≥20 起始、可續用至透析或腎移植」（Rec 11.11，2026-12-18 查閱全文）；ADA 2027 的 ≤30% 條文（Rec 11.10c）只針對 RAS 阻斷，且以 eGFR 下降表示；ESC 2023 直接支持「持續使用至 KRT 前、CKD 患者至少 eGFR ≥20 啟用」（已核實）；「mild eGFR decline alone 不停藥」之 ESC exact wording 未直接定位，為與 ESC 立場一致之推論；三層 <20/20–30/>30% 為 practical heuristic，非 KDIGO 官方條文分級
 - **Next Review Date**: 2026-09-18
 
 ## 相關筆記

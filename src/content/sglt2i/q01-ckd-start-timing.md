@@ -2,9 +2,9 @@
 question_id: Q01
 title: "CKD 病人何時應開始 SGLT2 inhibitor？"
 category: "啟用決策 (Initiation)"
-version: "v1.4"
+version: "v1.5"
 status: ""
-last_updated: 2026-04-04
+last_updated: 2026-12-18
 next_review: 2026-09-17
 seo_title: "CKD 何時開始 SGLT2i？啟用時機與 eGFR 門檻"
 description: "KDIGO 2024 建議 eGFR≥20 的 CKD 患者應啟用 SGLT2i（福適佳 dapagliflozin、恩排糖 empagliflozin）。涵蓋啟用條件、eGFR 門檻、禁忌症篩查與安全啟用流程。"
@@ -45,7 +45,9 @@ SGLT2 inhibitor 從過去的「血糖藥物」已重新被定位為「器官保�
 | **KDIGO 2024** | 2024 | Non-T2DM + CKD with UACR≥200 or HF features（eGFR≥20）：use SGLT2i | Grade 1A |
 | **KDIGO 2024** | 2024 | CKD with eGFR 20–45 + UACR<200：suggest SGLT2i | Grade 2B |
 | **KDIGO 2024** | 2024 | Continue SGLT2i even if eGFR falls below 20（until dialysis/transplant）| **Practice Point 3.7.1**（非 graded recommendation） |
-| **ADA 2026** | 2026 | **T2DM + CKD** 且 eGFR≥20：recommend SGLT2i to reduce CKD progression and CV events；if tolerated, continue until an individual starts dialysis（Section 11: CKD and Risk Management）。 | A（T2DM + CKD，eGFR≥20） |
+| **ADA 2027** | 2027 | **Rec 11.11**：T2DM + CKD，SGLT2i 在 eGFR≥20 起始，可安全續用至透析或腎移植。 | A（T2DM + CKD，eGFR≥20） |
+| **ADA 2027** | 2027 | **Rec 11.16**：eGFR <20、尚未透析者可安全續用 SGLT2i。 | 腎臟 B；心血管 C |
+| **ADA 2027**（新增） | 2027 | **Rec 11.5**：T2DM 合併 ASCVD 或有 ASCVD 風險者，可考慮 SGLT2i 作為 **CKD 初級預防**（尚未有 CKD）。正文同時寫明，ACEi／ARB 不建議只為預防 CKD 而使用。 | A |
 
 ---
 
@@ -58,16 +60,16 @@ SGLT2 inhibitor 從過去的「血糖藥物」已重新被定位為「器官保�
 1. **Type 2 Diabetes + CKD**
    - 啟用時機：eGFR≥20 mL/min/1.73m²（無需等待）
    - 不分 UACR 高低，應啟用 SGLT2i
-   - **證據等級**：Grade 1A（KDIGO 2024；ADA 2026 同向支持）
+   - **證據等級**：Grade 1A（KDIGO 2024；ADA 2027 Rec 11.11 同向支持）
 
 2. **Non-Diabetic CKD + Albuminuria**
    - 條件：UACR≥200 mg/g（≈20 mg/mmol），eGFR≥20 mL/min/1.73m²
-   - **證據等級**：Grade 1A（**KDIGO 2024**；ADA 2026 此 indication 不適用）
+   - **證據等級**：Grade 1A（**KDIGO 2024**；ADA 2027 此 indication 不適用）
 
 3. **CKD + Heart Failure Features**
    - 無論 DM 狀態與 albuminuria 程度；包括 HFrEF、HFmrEF、HFpEF
    - eGFR≥20：應啟用 SGLT2i
-   - **證據等級**：Grade 1A（**KDIGO 2024**；ADA 2026 此 indication 不適用）
+   - **證據等級**：Grade 1A（**KDIGO 2024**；ADA 2027 此 indication 不適用）
 
 #### **次要啟用條件（中等強度建議）**
 
@@ -219,10 +221,10 @@ CKD 患者就診
 - **Certainty Level**:
   - High：T2DM + CKD、albuminuric CKD、CKD + HF 的 routine initiation（多項大規模 RCT；KDIGO、ADA 高度一致）
   - Moderate：eGFR <20 新啟用、eGFR 20–45 + UACR<200（KDIGO Grade 2B）、practical monitoring workflow
-- **Evidence Sources**: DAPA-CKD（NCT03036150）、EMPA-KIDNEY（NCT03594110）、EMPA-KIDNEY LTE（PMID 39453837）、CREDENCE（NCT02065791）、DAPA-HF、EMPEROR-Reduced、EMPEROR-Preserved、DELIVER、KDIGO 2024、ADA 2026
+- **Evidence Sources**: DAPA-CKD（NCT03036150）、EMPA-KIDNEY（NCT03594110）、EMPA-KIDNEY LTE（PMID 39453837）、CREDENCE（NCT02065791）、DAPA-HF、EMPEROR-Reduced、EMPEROR-Preserved、DELIVER、KDIGO 2024、ADA 2027（ADA Standards of Care in Diabetes—2027, Section 11（Diabetes Care 2027;50[Suppl 1]:S279–S295，[doi:10.2337/dc27-S011](https://doi.org/10.2337/dc27-S011)））
 - **Trial Registration Cross-check**: DAPA-CKD (NCT03036150)、EMPA-KIDNEY (NCT03594110)、CREDENCE (NCT02065791)——ClinicalTrials.gov 登錄族群與介入設計與 note 主敘述相符
-- **Guideline Concordance**: KDIGO 2024 / ADA 2026 高度一致（Grade 1A for T2DM + CKD；Grade 2B for eGFR 20–45 + UACR<200 non-DM）；KDIGO PP 3.7.1 支持 eGFR<20 繼續使用；ADA 2026 明確對象為 T2DM + CKD
-- **Terminology Note**: KDIGO 引文用 KRT initiated；ADA 引文用 until an individual starts dialysis；正文統一為 KRT（dialysis or kidney transplant）
+- **Guideline Concordance**: KDIGO 2024 / ADA 2027 高度一致（Grade 1A for T2DM + CKD；Grade 2B for eGFR 20–45 + UACR<200 non-DM）；KDIGO PP 3.7.1 與 ADA 2027 Rec 11.16 都支持 eGFR<20 繼續使用；ADA 2027 明確對象為 T2DM + CKD；ADA 2027 Rec 11.5 另把 SGLT2i 延伸到 T2DM 高心血管風險者的 CKD 初級預防
+- **Terminology Note**: KDIGO 引文用 KRT initiated；ADA 2027 引文用 until dialysis or kidney transplant；正文統一為 KRT（dialysis or kidney transplant）
 - **Next Review Date**: 2026-09-17
 - **Clinical Relevance**: ★★★★★
 
