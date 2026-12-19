@@ -212,6 +212,13 @@ export const PODCAST_EPISODES: Record<string, PodcastEpisode> = {
 		youtubeId: 'zZ5iabJA4H0',
 		appleEpisodeId: '1000807191969', // 2026-12-13 取自 iTunes lookup API
 	},
+	'/blog/ada-2027-ckd-highlights/': {
+		episode: 'SP02',
+		title: '【臨床】還沒有 CKD，誰可以先考慮 SGLT2i？',
+		firstoryStoryId: 'cmxu7xtlz07f801tc5lg46oef',
+		youtubeId: 'Ua5OlKwXbog',
+		appleEpisodeId: '1000808373613', // 2026-12-19 取自 iTunes lookup API；Firstory RSS、YouTube 頻道 feed 同日核對
+	},
 };
 
 export function episodeForPath(pathname: string): PodcastEpisode | undefined {
